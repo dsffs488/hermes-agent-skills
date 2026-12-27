@@ -1,0 +1,78 @@
+# bendi-agent 本地 Ollama provider 配置模板（2026-08-09 实测可用）
+# 位置: ~/AppData/Local/hermes/profiles/bendi-agent/config.yaml
+# 步骤: hermes profile create bendi-agent → 覆盖此文件 → .env 加 OLLAMA_API_KEY=ollama
+#
+# 三个关键点（缺任何一个都会踩坑）:
+# 1. context_length + ollama_num_ctx 都设 65536 —— Hermes 硬检查上下文 ≥64K，
+#    低于会报 "Ollama loaded `xxx` with only 16,384 tokens ... needs at least 64,000"。
+#    Ollama 的 /v1/chat/completions 忽略 num_ctx 参数，实际运行时上下文由
+#    Modelfile 的 PARAMETER num_ctx 控制（8GB 卡 8B 模型 16K 全 GPU，见 local-llm-deployment）。
+# 2. extra_body.think: false —— qwen3 关闭思考。注意：直调 /v1 有效，但经 Hermes
+#    请求路径思考内容仍可能外泄，所以默认模型选无思考的 qwen2.5:7b。
+# 3. .env 占位 key: OLLAMA_API_KEY=ollama（Ollama 本地不校验，但 Hermes 要求 env 存在）。
+_config_version: 33
+agent:
+  reasoning_effort: auto
+  service_tier: fast
+custom_providers:
+- base_url: http://localhost:11434/v1
+  extra_body:
+    think: false
+  key_env: OLLAMA_API_KEY
+  model: qwen2.5:7b
+  models:
+  - qwen2.5:7b
+  - qwen3:8b
+  - qwen3:4b
+  name: ollama
+display:
+  language: zh
+memory:
+  provider: holographic
+model:
+  api_key_env: OLLAMA_API_KEY
+  base_url: http://localhost:11434/v1
+  context_length: 65536
+  default: qwen2.5:7b
+  ollama_num_ctx: 65536
+  provider: custom:ollama
+model_catalog:
+  excluded_providers:
+  - nous
+  - fireworks
+  - openrouter
+  - moa
+  - novita
+  - lmstudio
+  - anthropic
+  - openai-codex
+  - openai-api
+  - alibaba
+  - xai-oauth
+  - xiaomi
+  - tencent-tokenhub
+  - nvidia
+  - copilot
+  - copilot-acp
+  - huggingface
+  - gemini
+  - vertex
+  - xai
+  - deepseek
+  - zai
+  - kimi-coding
+  - kimi-coding-cn
+  - stepfun
+  - minimax
+  - minimax-oauth
+  - minimax-cn
+  - ollama-cloud
+  - arcee
+  - gmi
+  - kilocode
+  - opencode-zen
+  - opencode-go
+  - bedrock
+  - azure-foundry
+  - qwen-oauth
+timezone: Asia/Shanghai

@@ -1,0 +1,16 @@
+{
+  "Extreme": "性能",
+  "Balanced": "均衡",
+  "Silent": "安静",
+  "SuperBattery": "省电",
+  "ms": 1500,
+  "ui": {
+      "tip": "Fn+F7 模式切换",
+      "log": "打开日志",
+      "exit": "退出",
+      "now": "当前模式",
+      "panelTitle": "风扇模式",
+      "lnkName": "风扇模式",
+      "close": "关闭"
+    }
+}

@@ -1,0 +1,1147 @@
+{
+ "schema": 3,
+ "updated": "2026-12-27",
+ "unit": "元/百万 token（TokenPlus 实付价 actual_amount；平台内人民币计价，无汇率）",
+ "cost_def": {
+  "in_tokens": 20000,
+  "out_tokens": 8000,
+  "note": "单次任务成本口径"
+ },
+ "sources": "TokenPlus portal https://www.tokenplus.cn/portal/api/v1/models（2026-12-27 实抓，免鉴权，pageSize=20 翻页全量 56 条，其中 llm 48 条）",
+ "warning": "has_time_periods=true 的模型有峰谷价（当前取平台展示的实付价，高峰可能翻倍）；teleai/xing4.1-preview 是「限时一折」，随时涨价。报价格必须带 updated=2026-12-27。",
+ "platform_policy": "2026-12-27 起主平台＝TokenPlus（老板：MoAT 跨国充值费率太高）；MoAT/Command Code 保留 provider 段「MoAT 剩余」「Claude 形状」= 用剩余算力、非主平台、用完即弃；七牛/千问停用",
+ "retired_platforms": {
+  "七牛(海外)": "2026-12-20 老板确认不用了",
+  "qianwen": "2026-12-20 老板：算力用完了，之后不用千问"
+ },
+ "moat_residual": "MoAT 仍可调（provider 段「MoAT 剩余」/「Claude 形状」），预付余额用完为止，不记入本台账价格（不在本平台计价）。历史 MOAT 价目见 _备份/model-package-20261227-preTokenPlus/prices.json",
+ "models": {
+  "deepseek/deepseek-v4.1-flash-1214": {
+   "platform": "tokenplus",
+   "in": 0.34,
+   "out": 1.36,
+   "cache": 0.0068,
+   "base_in": 1.0,
+   "base_out": 4.0,
+   "discount": "34折",
+   "has_time_periods": true,
+   "ctx": 1048576,
+   "max_out": 393216,
+   "in_mod": [
+    "text",
+    "image"
+   ],
+   "tier": "L1 主力（池内备选：deepseek/deepseek-v4.1-flash-1017）",
+   "aa": null,
+   "vals": null
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "platform": "tokenplus",
+   "in": 0.31,
+   "out": 1.24,
+   "cache": 0.0062,
+   "base_in": 1.0,
+   "base_out": 4.0,
+   "discount": "31折",
+   "has_time_periods": true,
+   "ctx": 1000000,
+   "max_out": 393000,
+   "in_mod": [
+    "text",
+    "image",
+    "file"
+   ],
+   "tier": "L1 主力（池内备选：deepseek/deepseek-v4.1-flash-1214）",
+   "aa": 32,
+   "vals": 59.66
+  },
+  "deepseek/deepseek-v4.1-flash": {
+   "platform": "tokenplus",
+   "in": 0.5,
+   "out": 2.0,
+   "cache": 0.02,
+   "base_in": 1.0,
+   "base_out": 4.0,
+   "discount": "输入/输出五折",
+   "has_time_periods": true,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "qwen/qwen-3.7-flash": {
+   "platform": "tokenplus",
+   "in": 0.12,
+   "out": 0.48,
+   "cache": 0.012,
+   "base_in": 0.2,
+   "base_out": 0.8,
+   "discount": "六折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "L0 轻量",
+   "aa": null,
+   "vals": null
+  },
+  "tencent/hy4-flash": {
+   "platform": "tokenplus",
+   "in": 0.3,
+   "out": 1.2,
+   "cache": 0.012,
+   "base_in": 0.5,
+   "base_out": 2.0,
+   "discount": "六折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": 65536,
+   "in_mod": [
+    "text",
+    "image"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "z-ai/glm-5.3-flash": {
+   "platform": "tokenplus",
+   "in": 0.32,
+   "out": 1.12,
+   "cache": 0.092,
+   "base_in": 0.8,
+   "base_out": 2.8,
+   "discount": "四折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video",
+    "file"
+   ],
+   "tier": "L1w 写作",
+   "aa": null,
+   "vals": null
+  },
+  "deepseek/deepseek-v4-flash-0731": {
+   "platform": "tokenplus",
+   "in": 0.48,
+   "out": 1.44,
+   "cache": 0.016,
+   "base_in": 1.5,
+   "base_out": 4.5,
+   "discount": "三二折",
+   "has_time_periods": true,
+   "ctx": 1000000,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "teleai/xing4.1-preview": {
+   "platform": "tokenplus",
+   "in": 0.15,
+   "out": 0.6,
+   "cache": 0.0075,
+   "base_in": 1.5,
+   "base_out": 6.0,
+   "discount": "限时一折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "hy4.1-flash": {
+   "platform": "tokenplus",
+   "in": 0.475,
+   "out": 1.9,
+   "cache": 0.019,
+   "base_in": 0.5,
+   "base_out": 2.0,
+   "discount": "九五折",
+   "has_time_periods": false,
+   "ctx": 1024000,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "minimax/m4": {
+   "platform": "tokenplus",
+   "in": 5.0,
+   "out": 20.0,
+   "cache": 0.3,
+   "base_in": 5.0,
+   "base_out": 20.0,
+   "discount": "—",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": 131072,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "L3 定生死(备选)",
+   "aa": 47,
+   "vals": 61.65
+  },
+  "qwen/qwen-3.8-flash": {
+   "platform": "tokenplus",
+   "in": 0.42,
+   "out": 1.4175,
+   "cache": 0.0525,
+   "base_in": 0.8,
+   "base_out": 2.7,
+   "discount": "五二五折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": 128000,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "qwen/qwen4-max": {
+   "platform": "tokenplus",
+   "in": 4.7,
+   "out": 14.1,
+   "cache": 0.235,
+   "base_in": 10.0,
+   "base_out": 30.0,
+   "discount": "四七折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": 43,
+   "vals": 61.66
+  },
+  "z-ai/glm-5.4": {
+   "platform": "tokenplus",
+   "in": 5.2,
+   "out": 18.2,
+   "cache": 1.3,
+   "base_in": 8.0,
+   "base_out": 28.0,
+   "discount": "六五折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": 131072,
+   "in_mod": [
+    "text",
+    "image",
+    "video",
+    "file"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "qwen/qwen4-35b-a3b": {
+   "platform": "tokenplus",
+   "in": 0.26,
+   "out": 1.56,
+   "cache": 0.013,
+   "base_in": 0.4,
+   "base_out": 2.4,
+   "discount": "六五折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": 128000,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "moonshot-ai/kimi-k3.1-pro": {
+   "platform": "tokenplus",
+   "in": 4.55,
+   "out": 23.8,
+   "cache": 0.455,
+   "base_in": 13.0,
+   "base_out": 68.0,
+   "discount": "三五折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": 1048576,
+   "in_mod": [
+    "text",
+    "image",
+    "video",
+    "file"
+   ],
+   "tier": "",
+   "aa": 47,
+   "vals": 60.88
+  },
+  "deepseek/deepseek-v4-flash": {
+   "platform": "tokenplus",
+   "in": 0.7,
+   "out": 1.4,
+   "cache": 0.14,
+   "base_in": 1.0,
+   "base_out": 2.0,
+   "discount": "七折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "tencent/hy4": {
+   "platform": "tokenplus",
+   "in": 3.6,
+   "out": 10.8,
+   "cache": 0.18,
+   "base_in": 6.0,
+   "base_out": 18.0,
+   "discount": "六折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": 65536,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "moonshot-ai/kimi-k3.2-flash": {
+   "platform": "tokenplus",
+   "in": 2.0,
+   "out": 8.0,
+   "cache": 0.04,
+   "base_in": 2.0,
+   "base_out": 8.0,
+   "discount": "—",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "video",
+    "text",
+    "image"
+   ],
+   "tier": "L3 定生死",
+   "aa": null,
+   "vals": null
+  },
+  "xiaomi/mimo-v2.6-flash": {
+   "platform": "tokenplus",
+   "in": 0.945,
+   "out": 1.89,
+   "cache": 0.0189,
+   "base_in": 1.0,
+   "base_out": 2.0,
+   "discount": "九四五折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "deepseek/deepseek-v4-pro-0813": {
+   "platform": "tokenplus",
+   "in": 1.44,
+   "out": 4.32,
+   "cache": 0.048,
+   "base_in": 4.5,
+   "base_out": 13.5,
+   "discount": "三二折",
+   "has_time_periods": true,
+   "ctx": 1000000,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "minimax/m3.1-flash": {
+   "platform": "tokenplus",
+   "in": 0.94,
+   "out": 3.76,
+   "cache": 0.094,
+   "base_in": 1.0,
+   "base_out": 4.0,
+   "discount": "高峰九四折闲时八四折",
+   "has_time_periods": true,
+   "ctx": 1000000,
+   "max_out": 524288,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "xiaomi/mimo-v2.6-pro": {
+   "platform": "tokenplus",
+   "in": 2.835,
+   "out": 5.67,
+   "cache": 0.023625,
+   "base_in": 3.0,
+   "base_out": 6.0,
+   "discount": "九四五折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "tier": "L2 强判读",
+   "aa": null,
+   "vals": null
+  },
+  "deepseek/deepseek-v4-pro": {
+   "platform": "tokenplus",
+   "in": 6.0,
+   "out": 12.0,
+   "cache": 0.5,
+   "base_in": 12.0,
+   "base_out": 24.0,
+   "discount": "五折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "z-ai/glm-5.3-flashx": {
+   "platform": "tokenplus",
+   "in": 1.47,
+   "out": 5.145,
+   "cache": 0.41895,
+   "base_in": 2.0,
+   "base_out": 7.0,
+   "discount": "七三五折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": null,
+   "in_mod": [
+    "image",
+    "video",
+    "file"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "z-ai/glm-5.3": {
+   "platform": "tokenplus",
+   "in": 3.2,
+   "out": 11.2,
+   "cache": 0.8,
+   "base_in": 8.0,
+   "base_out": 28.0,
+   "discount": "四折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "baidu/ernie-5.5-flash-preview": {
+   "platform": "tokenplus",
+   "in": 0.9,
+   "out": 3.6,
+   "cache": 0.09,
+   "base_in": 2.0,
+   "base_out": 8.0,
+   "discount": "四五折",
+   "has_time_periods": true,
+   "ctx": 1000000,
+   "max_out": 1000000,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "deepseek/deepseek-v3.2": {
+   "platform": "tokenplus",
+   "in": 4.0,
+   "out": 6.0,
+   "cache": 0.4,
+   "base_in": 4.0,
+   "base_out": 6.0,
+   "discount": "—",
+   "has_time_periods": false,
+   "ctx": 160000,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "stepfun/step-5": {
+   "platform": "tokenplus",
+   "in": 5.25,
+   "out": 15.0,
+   "cache": 0.525,
+   "base_in": 7.0,
+   "base_out": 20.0,
+   "discount": "75折",
+   "has_time_periods": false,
+   "ctx": 1024000,
+   "max_out": 64000,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "stepfun/step-5-preview": {
+   "platform": "tokenplus",
+   "in": 4.9,
+   "out": 14.0,
+   "cache": 0.49,
+   "base_in": 7.0,
+   "base_out": 20.0,
+   "discount": "7折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "video",
+    "image"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "moonshot-ai/kimi-k2.7-code": {
+   "platform": "tokenplus",
+   "in": 3.25,
+   "out": 13.5,
+   "cache": 1.3,
+   "base_in": 6.5,
+   "base_out": 27.0,
+   "discount": "输入/输出五折",
+   "has_time_periods": false,
+   "ctx": 256000,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "qwen/qwen-3.8-max": {
+   "platform": "tokenplus",
+   "in": 6.3,
+   "out": 18.9,
+   "cache": 0.525,
+   "base_in": 12.0,
+   "base_out": 36.0,
+   "discount": "五二五折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "qwen/qwen-3.8-27b": {
+   "platform": "tokenplus",
+   "in": 1.95,
+   "out": 7.8,
+   "cache": 0.39,
+   "base_in": 3.0,
+   "base_out": 12.0,
+   "discount": "六五折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "minimax/m3": {
+   "platform": "tokenplus",
+   "in": 1.764,
+   "out": 7.056,
+   "cache": 0.3528,
+   "base_in": 4.2,
+   "base_out": 16.8,
+   "discount": "四二折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "z-ai/glm-5.2": {
+   "platform": "tokenplus",
+   "in": 3.2,
+   "out": 11.2,
+   "cache": 0.8,
+   "base_in": 8.0,
+   "base_out": 28.0,
+   "discount": "四折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "bytedance/seed-2.1-pro": {
+   "platform": "tokenplus",
+   "in": 6.0,
+   "out": 30.0,
+   "cache": 1.2,
+   "base_in": 6.0,
+   "base_out": 30.0,
+   "discount": "—",
+   "has_time_periods": false,
+   "ctx": 262144,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "moonshot-ai/kimi-k3": {
+   "platform": "tokenplus",
+   "in": 10.5,
+   "out": 52.5,
+   "cache": 1.05,
+   "base_in": 20.0,
+   "base_out": 100.0,
+   "discount": "五二五折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "qwen/qwen-3.6-plus": {
+   "platform": "tokenplus",
+   "in": 2.0,
+   "out": 12.0,
+   "cache": 0.2,
+   "base_in": 2.0,
+   "base_out": 12.0,
+   "discount": "—",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "qwen/qwen-3.7-plus": {
+   "platform": "tokenplus",
+   "in": 1.2,
+   "out": 4.8,
+   "cache": 0.24,
+   "base_in": 2.0,
+   "base_out": 8.0,
+   "discount": "六折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "bytedance/seed-2.1-turbo": {
+   "platform": "tokenplus",
+   "in": 3.0,
+   "out": 15.0,
+   "cache": 0.6,
+   "base_in": 3.0,
+   "base_out": 15.0,
+   "discount": "—",
+   "has_time_periods": false,
+   "ctx": 262144,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "tencent/hy4-preview": {
+   "platform": "tokenplus",
+   "in": 5.04,
+   "out": 15.12,
+   "cache": 0.252,
+   "base_in": 6.0,
+   "base_out": 18.0,
+   "discount": "八四折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "z-ai/glm-5": {
+   "platform": "tokenplus",
+   "in": 2.2,
+   "out": 9.9,
+   "cache": 0.55,
+   "base_in": 4.0,
+   "base_out": 18.0,
+   "discount": "五五折",
+   "has_time_periods": false,
+   "ctx": 200000,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "z-ai/glm-5.1": {
+   "platform": "tokenplus",
+   "in": 3.3,
+   "out": 13.2,
+   "cache": 0.715,
+   "base_in": 6.0,
+   "base_out": 24.0,
+   "discount": "五五折",
+   "has_time_periods": false,
+   "ctx": 200000,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "moonshot-ai/kimi-k2.6": {
+   "platform": "tokenplus",
+   "in": 4.225,
+   "out": 17.55,
+   "cache": 0.715,
+   "base_in": 6.5,
+   "base_out": 27.0,
+   "discount": "六五折",
+   "has_time_periods": false,
+   "ctx": 256000,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "image",
+    "video"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "qwen/qwen-3.7-max": {
+   "platform": "tokenplus",
+   "in": 4.5,
+   "out": 13.5,
+   "cache": 0.375,
+   "base_in": 12.0,
+   "base_out": 36.0,
+   "discount": "三七五折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "baidu/ernie-5.1": {
+   "platform": "tokenplus",
+   "in": 1.4,
+   "out": 6.3,
+   "cache": null,
+   "base_in": 4.0,
+   "base_out": 18.0,
+   "discount": "三五折",
+   "has_time_periods": false,
+   "ctx": 131072,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "longcat-2.0": {
+   "platform": "tokenplus",
+   "in": 2.0,
+   "out": 8.0,
+   "cache": 0.04,
+   "base_in": 5.0,
+   "base_out": 20.0,
+   "discount": "四折",
+   "has_time_periods": false,
+   "ctx": 1048576,
+   "max_out": null,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "stepfun/step-3.7-flash": {
+   "platform": "tokenplus",
+   "in": 1.35,
+   "out": 8.1,
+   "cache": 0.27,
+   "base_in": 1.35,
+   "base_out": 8.1,
+   "discount": "—",
+   "has_time_periods": false,
+   "ctx": 256000,
+   "max_out": null,
+   "in_mod": [
+    "text",
+    "video",
+    "image"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  },
+  "baidu/ernie-light-dt-1.0": {
+   "platform": "tokenplus",
+   "in": 3.6,
+   "out": 12.6,
+   "cache": 0.36,
+   "base_in": 8.0,
+   "base_out": 28.0,
+   "discount": "四五折",
+   "has_time_periods": false,
+   "ctx": 1000000,
+   "max_out": 131072,
+   "in_mod": [
+    "text"
+   ],
+   "tier": "",
+   "aa": null,
+   "vals": null
+  }
+ },
+ "derived": {
+  "deepseek/deepseek-v4.1-flash-1214": {
+   "cost_20k8k": 0.01768,
+   "x_vs_L1": 1.0
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "cost_20k8k": 0.01612,
+   "x_vs_L1": 0.91
+  },
+  "deepseek/deepseek-v4.1-flash": {
+   "cost_20k8k": 0.026,
+   "x_vs_L1": 1.47
+  },
+  "qwen/qwen-3.7-flash": {
+   "cost_20k8k": 0.00624,
+   "x_vs_L1": 0.35
+  },
+  "tencent/hy4-flash": {
+   "cost_20k8k": 0.0156,
+   "x_vs_L1": 0.88
+  },
+  "z-ai/glm-5.3-flash": {
+   "cost_20k8k": 0.01536,
+   "x_vs_L1": 0.87
+  },
+  "deepseek/deepseek-v4-flash-0731": {
+   "cost_20k8k": 0.02112,
+   "x_vs_L1": 1.19
+  },
+  "teleai/xing4.1-preview": {
+   "cost_20k8k": 0.0078,
+   "x_vs_L1": 0.44
+  },
+  "hy4.1-flash": {
+   "cost_20k8k": 0.0247,
+   "x_vs_L1": 1.4
+  },
+  "minimax/m4": {
+   "cost_20k8k": 0.26,
+   "x_vs_L1": 14.71
+  },
+  "qwen/qwen-3.8-flash": {
+   "cost_20k8k": 0.01974,
+   "x_vs_L1": 1.12
+  },
+  "qwen/qwen4-max": {
+   "cost_20k8k": 0.2068,
+   "x_vs_L1": 11.7
+  },
+  "z-ai/glm-5.4": {
+   "cost_20k8k": 0.2496,
+   "x_vs_L1": 14.12
+  },
+  "qwen/qwen4-35b-a3b": {
+   "cost_20k8k": 0.01768,
+   "x_vs_L1": 1.0
+  },
+  "moonshot-ai/kimi-k3.1-pro": {
+   "cost_20k8k": 0.2814,
+   "x_vs_L1": 15.92
+  },
+  "deepseek/deepseek-v4-flash": {
+   "cost_20k8k": 0.0252,
+   "x_vs_L1": 1.43
+  },
+  "tencent/hy4": {
+   "cost_20k8k": 0.1584,
+   "x_vs_L1": 8.96
+  },
+  "moonshot-ai/kimi-k3.2-flash": {
+   "cost_20k8k": 0.104,
+   "x_vs_L1": 5.88
+  },
+  "xiaomi/mimo-v2.6-flash": {
+   "cost_20k8k": 0.03402,
+   "x_vs_L1": 1.92
+  },
+  "deepseek/deepseek-v4-pro-0813": {
+   "cost_20k8k": 0.06336,
+   "x_vs_L1": 3.58
+  },
+  "minimax/m3.1-flash": {
+   "cost_20k8k": 0.04888,
+   "x_vs_L1": 2.76
+  },
+  "xiaomi/mimo-v2.6-pro": {
+   "cost_20k8k": 0.10206,
+   "x_vs_L1": 5.77
+  },
+  "deepseek/deepseek-v4-pro": {
+   "cost_20k8k": 0.216,
+   "x_vs_L1": 12.22
+  },
+  "z-ai/glm-5.3-flashx": {
+   "cost_20k8k": 0.07056,
+   "x_vs_L1": 3.99
+  },
+  "z-ai/glm-5.3": {
+   "cost_20k8k": 0.1536,
+   "x_vs_L1": 8.69
+  },
+  "baidu/ernie-5.5-flash-preview": {
+   "cost_20k8k": 0.0468,
+   "x_vs_L1": 2.65
+  },
+  "deepseek/deepseek-v3.2": {
+   "cost_20k8k": 0.128,
+   "x_vs_L1": 7.24
+  },
+  "stepfun/step-5": {
+   "cost_20k8k": 0.225,
+   "x_vs_L1": 12.73
+  },
+  "stepfun/step-5-preview": {
+   "cost_20k8k": 0.21,
+   "x_vs_L1": 11.88
+  },
+  "moonshot-ai/kimi-k2.7-code": {
+   "cost_20k8k": 0.173,
+   "x_vs_L1": 9.79
+  },
+  "qwen/qwen-3.8-max": {
+   "cost_20k8k": 0.2772,
+   "x_vs_L1": 15.68
+  },
+  "qwen/qwen-3.8-27b": {
+   "cost_20k8k": 0.1014,
+   "x_vs_L1": 5.74
+  },
+  "minimax/m3": {
+   "cost_20k8k": 0.091728,
+   "x_vs_L1": 5.19
+  },
+  "z-ai/glm-5.2": {
+   "cost_20k8k": 0.1536,
+   "x_vs_L1": 8.69
+  },
+  "bytedance/seed-2.1-pro": {
+   "cost_20k8k": 0.36,
+   "x_vs_L1": 20.36
+  },
+  "moonshot-ai/kimi-k3": {
+   "cost_20k8k": 0.63,
+   "x_vs_L1": 35.63
+  },
+  "qwen/qwen-3.6-plus": {
+   "cost_20k8k": 0.136,
+   "x_vs_L1": 7.69
+  },
+  "qwen/qwen-3.7-plus": {
+   "cost_20k8k": 0.0624,
+   "x_vs_L1": 3.53
+  },
+  "bytedance/seed-2.1-turbo": {
+   "cost_20k8k": 0.18,
+   "x_vs_L1": 10.18
+  },
+  "tencent/hy4-preview": {
+   "cost_20k8k": 0.22176,
+   "x_vs_L1": 12.54
+  },
+  "z-ai/glm-5": {
+   "cost_20k8k": 0.1232,
+   "x_vs_L1": 6.97
+  },
+  "z-ai/glm-5.1": {
+   "cost_20k8k": 0.1716,
+   "x_vs_L1": 9.71
+  },
+  "moonshot-ai/kimi-k2.6": {
+   "cost_20k8k": 0.2249,
+   "x_vs_L1": 12.72
+  },
+  "qwen/qwen-3.7-max": {
+   "cost_20k8k": 0.198,
+   "x_vs_L1": 11.2
+  },
+  "baidu/ernie-5.1": {
+   "cost_20k8k": 0.0784,
+   "x_vs_L1": 4.43
+  },
+  "longcat-2.0": {
+   "cost_20k8k": 0.104,
+   "x_vs_L1": 5.88
+  },
+  "stepfun/step-3.7-flash": {
+   "cost_20k8k": 0.0918,
+   "x_vs_L1": 5.19
+  },
+  "baidu/ernie-light-dt-1.0": {
+   "cost_20k8k": 0.1728,
+   "x_vs_L1": 9.77
+  }
+ },
+ "notes": [
+  "2026-12-08 21:45 重抓 portal：1017 实付 0.32/1.28（12-07 快照同值）；此前误填 0.64/2.56 系把 12-03 价标成 12-07。连带修正 ask.py PRICE 表与决策链倍率（L1→L2 应为 12.4×、p*=8.6%）。",
+  "2026-12-19 核验：MOAT 官方页逐行比对，改正 GLM-5.4(5.2/18.2→7.5075/23.595)、GLM-5.3(3.5035/11.011→4.004/12.584)；其余 MOAT 行与官方页一致（deepseek-v4.1-flash 0.429/1.716 非峰、glm-5.3-flash 0.3217/1.0725、minimax-m4 5.72/22.165、gemini-4-carbon 14.3/71.5、Qwen4-Max 10.725/32.175、mimo-v2.6-pro 3.1103/6.2205 等）。",
+  "2026-12-23 复核：抓 MOAT 官方会员页（commandcode.ai/docs/moat 页面数据 rows）12 行，与 prices.json 里 5 个 MOAT 档位（deepseek-v4.1-flash / glm-5.3-flash / GLM-5.3 / GLM-5.4 / Kimi-K3.1-Pro）逐行比对 in/out 全等，折扣 60/70/60/25/50% 未变、无 endsAt；无改价。",
+  "2026-12-27 老板：算力平台由 Command Code/MOAT 换回 TokenPlus（理由：MoAT 跨国充值费率高）。全表按 portal 实抓重建，48 个 llm；旧 37 条 MOAT 台账移到 _备份/model-package-20261227-preTokenPlus/prices.json。现役五档：L0 轻量 qwen/qwen-3.7-flash(0.12/0.48) · L1 主力 deepseek/deepseek-v4.1-flash-1017(0.31/1.24, 池内备选 -1214 0.34/1.36) · L1w 写作 z-ai/glm-5.3-flash(0.32/1.12) · L2 强判读 xiaomi/mimo-v2.6-pro(2.835/5.67) · L3 定生死 minimax/m4(5.0/20.0)；五档 + 经理 key 均 200 实调通。"
+ ],
+ "note": "主平台 TokenPlus（2026-12-27 起）；实付价=portal actual_amount；质量分口径见 quality-evidence.json（多榜交叉 2026-12-20）",
+ "_note": " 2026-12-27 二次更新：L1 主力首改 -1214（v9.0.1）、L3 定生死首改 moonshot-ai/kimi-k3.2-flash（备选 minimax/m4，v9.0.2）。"
+}

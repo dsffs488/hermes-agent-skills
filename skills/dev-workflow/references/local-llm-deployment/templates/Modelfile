@@ -1,0 +1,6 @@
+# Ollama Modelfile 模板：从 GGUF 文件导入模型
+# 用法:
+#   cd /d/model && echo 'FROM D:\model\qwen3-8b-q4_k_m.gguf' > Modelfile
+#   ollama create qwen3:8b -f Modelfile
+#   ollama list   # 确认导入
+FROM D:\model\qwen3-8b-q4_k_m.gguf

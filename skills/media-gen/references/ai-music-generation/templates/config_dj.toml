@@ -1,0 +1,36 @@
+# ACE-Step 1.5 配置模板（8GB 显存 RTX 4060 Laptop 验证可用，2026-08-14）
+#
+# 运行前必须删残留草稿（否则歌词被覆盖成人声消失）：
+#   cd "$WORK_DIR/工具/ACE-Step-1.5"
+#   rm -f instruction.txt && .venv/Scripts/python.exe cli.py -c config_dj.toml
+
+# ============ 人声 DJ（LM 自动写中文歌词，已验证跑通）============
+task_type = "text2music"
+caption = "一首抓耳的中文DJ电子舞曲，副歌旋律洗脑易跟唱有记忆点，强劲EDM四拍鼓点，重低音贝斯和bass drop，drop段落有强烈build-up和释放，适合抖音热舞和夜店氛围，人声清晰有感染力，华丽合成器音色，高能量动感"
+duration = 45
+bpm = 128
+keyscale = "A minor"
+timesignature = "4"          # 必须写 "4"，别写 "4/4"（否则误判触发重新生成，见坑 6）
+vocal_language = "zh"
+use_cot_lyrics = true        # LM 自动写中文歌词（需 0.6B LM 模型，见坑 4）
+thinking = true
+offload_to_cpu = false       # 关键：8GB 显存必须关 offload，否则段错误 exit 139（见坑 4）
+offload_dit_to_cpu = false   # 同上
+save_dir = "output/dj_vocal"
+audio_format = "mp3"
+batch_size = 2               # 8GB 卡实际只出 1 首（VRAM 紧张）
+use_random_seed = true
+
+# ============ 纯音乐 DJ（无歌词，~6 秒出 2 首 45s）============
+# 把上面字段替换成下面这组（删 vocal_language / use_cot_lyrics / thinking）：
+#   instrumental = true
+#   thinking = false           # 必须 false；true 会触发 input() 交互，后台跑 EOFError
+#   offload_to_cpu = false     # 8GB 显存同样要关，避免 DiT offload 段错误
+#   offload_dit_to_cpu = false
+#   save_dir = "output/dj"
+# 其余字段（task_type / caption / duration / bpm / keyscale / timesignature / batch_size）同上。
+
+# ============ 直接给固定歌词（绕过 LM，未实测）============
+#   use_cot_lyrics = false     # 不初始化 LM
+#   lyrics = "你的中文歌词，段落用 [Verse]/[Chorus] 标记"
+#   vocal_language = "zh"

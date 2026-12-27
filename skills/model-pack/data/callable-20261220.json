@@ -1,0 +1,4680 @@
+{
+ "generated": "2026-12-20T15:54:40",
+ "platforms": {
+  "moat": "https://api.commandcode.ai/inference/v1",
+  "tp": "https://api.tokenplus.cn/v1",
+  "ds": "https://api.deepseek.com/v1",
+  "qwen": "https://maas.qianwenaiapi.com/compatible-mode/v1"
+ },
+ "results": [
+  {
+   "platform": "moat",
+   "id": "deepseek/deepseek-v4.1-flash",
+   "state": "ok",
+   "ms": 6635,
+   "model_returned": "deepseek/deepseek-v4.1-flash",
+   "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 5,
+    "total_tokens": 36,
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "text_tokens": 0,
+     "image_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "audio_tokens": 0,
+     "reasoning_tokens": 5,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0,
+     "text_tokens": 0,
+     "image_tokens": 0,
+     "video_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "moat",
+   "id": "xiaomi/mimo-v2.6-pro",
+   "state": "ok",
+   "ms": 3087,
+   "model_returned": "xiaomi/mimo-v2.6-pro",
+   "usage": {
+    "prompt_tokens": 8,
+    "completion_tokens": 5,
+    "total_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": true
+  },
+  {
+   "platform": "moat",
+   "id": "xiaomi/mimo-v2.6-flash",
+   "state": "ok",
+   "ms": 3079,
+   "model_returned": "xiaomi/mimo-v2.6-flash",
+   "usage": {
+    "prompt_tokens": 8,
+    "completion_tokens": 5,
+    "total_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": true
+  },
+  {
+   "platform": "moat",
+   "id": "z-ai/glm-5.3-flash",
+   "state": "ok",
+   "ms": 2546,
+   "model_returned": "z-ai/glm-5.3-flash",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "moat",
+   "id": "Qwen/Qwen4-Max",
+   "state": "ok",
+   "ms": 6210,
+   "model_returned": "Qwen/Qwen4-Max",
+   "usage": {
+    "prompt_tokens": 23,
+    "completion_tokens": 5,
+    "total_tokens": 28,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": true
+  },
+  {
+   "platform": "moat",
+   "id": "zai-org/GLM-5.3",
+   "state": "ok",
+   "ms": 2587,
+   "model_returned": "zai-org/GLM-5.3",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "total_tokens": 18,
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "text_tokens": 0,
+     "image_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "audio_tokens": 0,
+     "reasoning_tokens": 5,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0,
+     "text_tokens": 0,
+     "image_tokens": 0,
+     "video_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "moat",
+   "id": "minimax/minimax-m4",
+   "state": "ok",
+   "ms": 2651,
+   "model_returned": "minimax/minimax-m4",
+   "usage": {
+    "total_tokens": 217,
+    "prompt_tokens": 212,
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "moat",
+   "id": "google/gemini-4-carbon",
+   "state": "ok",
+   "ms": 4202,
+   "model_returned": "google/gemini-4-carbon",
+   "usage": {
+    "prompt_tokens": 35,
+    "completion_tokens": 5,
+    "total_tokens": 40,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": true
+  },
+  {
+   "platform": "moat",
+   "id": "google/gemini-4-argon",
+   "state": "ok",
+   "ms": 5787,
+   "model_returned": "google/gemini-4-argon",
+   "usage": {
+    "prompt_tokens": 35,
+    "completion_tokens": 5,
+    "total_tokens": 40,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": false
+  },
+  {
+   "platform": "moat",
+   "id": "deepseek/deepseek-v4-pro",
+   "state": "ok",
+   "ms": 4691,
+   "model_returned": "deepseek/deepseek-v4-pro",
+   "usage": {
+    "prompt_tokens": 84,
+    "completion_tokens": 5,
+    "total_tokens": 89,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": true
+  },
+  {
+   "platform": "moat",
+   "id": "Qwen/Qwen3.7-Plus",
+   "state": "ok",
+   "ms": 7644,
+   "model_returned": "Qwen/Qwen3.7-Plus",
+   "usage": {
+    "prompt_tokens": 11,
+    "completion_tokens": 179,
+    "total_tokens": 190,
+    "prompt_tokens_details": {
+     "text_tokens": 11
+    },
+    "completion_tokens_details": {
+     "text_tokens": 2,
+     "reasoning_tokens": 176
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "moat",
+   "id": "google/gemini-4-neon",
+   "state": "ok",
+   "ms": 3213,
+   "model_returned": "google/gemini-4-neon",
+   "usage": {
+    "prompt_tokens": 35,
+    "completion_tokens": 5,
+    "total_tokens": 40,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": true
+  },
+  {
+   "platform": "moat",
+   "id": "google/gemini-3.8-flash",
+   "state": "ok",
+   "ms": 8469,
+   "model_returned": "google/gemini-3.8-flash",
+   "usage": {
+    "prompt_tokens": 1,
+    "completion_tokens": 2,
+    "total_tokens": 3,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": true
+  },
+  {
+   "platform": "moat",
+   "id": "gpt-6.3-astra",
+   "state": "ok",
+   "ms": 2899,
+   "model_returned": "gpt-6.3-astra",
+   "usage": {
+    "prompt_tokens": 7,
+    "completion_tokens": 10,
+    "total_tokens": 17,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": false
+  },
+  {
+   "platform": "moat",
+   "id": "zai-org/GLM-5.4",
+   "state": "ok",
+   "ms": 3700,
+   "model_returned": "zai-org/GLM-5.4",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "total_tokens": 18,
+    "prompt_tokens_details": {
+     "audio_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "text_tokens": 0,
+     "image_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "audio_tokens": 0,
+     "reasoning_tokens": 5,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0,
+     "text_tokens": 0,
+     "image_tokens": 0,
+     "video_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "moat",
+   "id": "recursive/flint-v1.1:free",
+   "state": "ok",
+   "ms": 7486,
+   "model_returned": "recursive/flint-v1.1:free",
+   "usage": {
+    "prompt_tokens": 3,
+    "completion_tokens": 5,
+    "total_tokens": 8,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4,
+     "reasoning_tokens_estimated": true,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": true
+  },
+  {
+   "platform": "moat",
+   "id": "reflection/beam-contributor:free",
+   "state": "ok",
+   "ms": 3275,
+   "model_returned": "reflection/beam-contributor:free",
+   "usage": {
+    "prompt_tokens": 47,
+    "completion_tokens": 5,
+    "total_tokens": 52,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "image_tokens": 0
+    },
+    "cache_creation_input_tokens": 0
+   },
+   "empty": true
+  },
+  {
+   "platform": "moat",
+   "id": "subquadratic/subq-savant-1.4",
+   "state": "err",
+   "ms": 5111,
+   "msg": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+  },
+  {
+   "platform": "moat",
+   "id": "stealth/crux-alpha:free",
+   "state": "ok",
+   "ms": 5281,
+   "model_returned": "stealth/crux-alpha:free",
+   "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 47,
+    "total_tokens": 153,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 102
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "baidu/ernie-5.1",
+   "state": "ok",
+   "ms": 1451,
+   "model_returned": "baidu/ernie-5.1",
+   "usage": {
+    "prompt_tokens": 1,
+    "completion_tokens": 5,
+    "total_tokens": 6,
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 3.29e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "baidu/ernie-5.5-flash-preview",
+   "state": "ok",
+   "ms": 483,
+   "model_returned": "baidu/ernie-5.5-flash-preview",
+   "usage": {
+    "prompt_tokens": 26,
+    "completion_tokens": 5,
+    "total_tokens": 31,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6
+    },
+    "cost": 4.14e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "baidu/ernie-light-dt-1.0",
+   "state": "ok",
+   "ms": 1630,
+   "model_returned": "baidu/ernie-light-dt-1.0",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "total_tokens": 18,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6
+    },
+    "cost": 0.0001098
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "bytedance/seed-2.1-pro",
+   "state": "ok",
+   "ms": 983,
+   "model_returned": "bytedance/seed-2.1-pro",
+   "usage": {
+    "prompt_tokens": 47,
+    "completion_tokens": 5,
+    "total_tokens": 52,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.000432
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "bytedance/seed-2.1-turbo",
+   "state": "ok",
+   "ms": 2568,
+   "model_returned": "bytedance/seed-2.1-turbo",
+   "usage": {
+    "prompt_tokens": 47,
+    "completion_tokens": 5,
+    "total_tokens": 52,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.000216
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "deepseek/deepseek-v3.2",
+   "state": "ok",
+   "ms": 1598,
+   "model_returned": "deepseek/deepseek-v3.2",
+   "usage": {
+    "prompt_tokens": 5,
+    "completion_tokens": 5,
+    "total_tokens": 10,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "cost": 5e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "deepseek/deepseek-v4-flash",
+   "state": "ok",
+   "ms": 840,
+   "model_returned": "deepseek/deepseek-v4-flash",
+   "usage": {
+    "prompt_tokens": 5,
+    "completion_tokens": 5,
+    "total_tokens": 10,
+    "completion_tokens_details": {
+     "reasoning_tokens": 7
+    },
+    "cost": 1.05e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "deepseek/deepseek-v4-flash-0731",
+   "state": "ok",
+   "ms": 7861,
+   "model_returned": "deepseek/deepseek-v4-flash-0731",
+   "usage": {
+    "prompt_tokens": 5,
+    "completion_tokens": 264,
+    "total_tokens": 269,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 263
+    },
+    "cost": 0.002391
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "deepseek/deepseek-v4-pro",
+   "state": "ok",
+   "ms": 1261,
+   "model_returned": "deepseek/deepseek-v4-pro",
+   "usage": {
+    "prompt_tokens": 5,
+    "completion_tokens": 5,
+    "total_tokens": 10,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 9e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "state": "ok",
+   "ms": 1781,
+   "model_returned": "deepseek/deepseek-v4-pro-0813",
+   "usage": {
+    "prompt_tokens": 84,
+    "completion_tokens": 5,
+    "total_tokens": 89,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.00084645
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "deepseek/deepseek-v4.1-flash",
+   "state": "ok",
+   "ms": 1270,
+   "model_returned": "deepseek/deepseek-v4.1-flash",
+   "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 5,
+    "total_tokens": 36,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "cache_creation_input_tokens": 0,
+     "text_tokens": 0,
+     "image_tokens": 0,
+     "video_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "text_tokens": 0,
+     "reasoning_tokens": 5,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "cost": 6.12e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "state": "ok",
+   "ms": 926,
+   "model_returned": "deepseek/deepseek-v4.1-flash-1017",
+   "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 5,
+    "total_tokens": 36,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 4.845e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "state": "ok",
+   "ms": 582,
+   "model_returned": "deepseek/deepseek-v4.1-flash-1214",
+   "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 5,
+    "total_tokens": 36,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 1.734e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "longcat-2.0",
+   "state": "ok",
+   "ms": 1829,
+   "model_returned": "longcat-2.0",
+   "usage": {
+    "prompt_tokens": 8,
+    "completion_tokens": 5,
+    "total_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "cache_creation_input_tokens": 0,
+     "text_tokens": 0,
+     "image_tokens": 0,
+     "video_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4
+    },
+    "cost": 5.6e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "minimax/m3",
+   "state": "ok",
+   "ms": 986,
+   "model_returned": "minimax/m3",
+   "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 5,
+    "total_tokens": 204,
+    "prompt_tokens_details": {
+     "cached_tokens": 198
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4
+    },
+    "cost": 0.0001068984
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "minimax/m3.1-flash",
+   "state": "ok",
+   "ms": 1259,
+   "model_returned": "minimax/m3.1-flash",
+   "usage": {
+    "prompt_tokens": 203,
+    "completion_tokens": 5,
+    "total_tokens": 208,
+    "prompt_tokens_details": {
+     "cached_tokens": 202
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4
+    },
+    "cost": 4.12e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "minimax/m4",
+   "state": "ok",
+   "ms": 1048,
+   "model_returned": "minimax/m4",
+   "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 5,
+    "total_tokens": 204,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4
+    },
+    "cost": 0.001095
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "moonshot-ai/kimi-k2.6",
+   "state": "ok",
+   "ms": 657,
+   "model_returned": "moonshot-ai/kimi-k2.6",
+   "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 5,
+    "total_tokens": 15,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 10
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    },
+    "cost": 0.00013
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "moonshot-ai/kimi-k2.7-code",
+   "state": "ok",
+   "ms": 634,
+   "model_returned": "moonshot-ai/kimi-k2.7-code",
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 5,
+    "total_tokens": 14,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 9
+    },
+    "completion_tokens_details": {
+     "text_tokens": 0,
+     "reasoning_tokens": 5
+    },
+    "cost": 0.000145125
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "moonshot-ai/kimi-k3",
+   "state": "ok",
+   "ms": 790,
+   "model_returned": "moonshot-ai/kimi-k3",
+   "usage": {
+    "prompt_tokens": 86,
+    "completion_tokens": 5,
+    "total_tokens": 91,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 86
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.00222
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "moonshot-ai/kimi-k3.1-pro",
+   "state": "ok",
+   "ms": 1059,
+   "model_returned": "moonshot-ai/kimi-k3.1-pro",
+   "usage": {
+    "prompt_tokens": 23,
+    "completion_tokens": 5,
+    "total_tokens": 28,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 23
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.00047925
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "qwen/qwen-3.6-plus",
+   "state": "ok",
+   "ms": 619,
+   "model_returned": "qwen/qwen-3.6-plus",
+   "usage": {
+    "prompt_tokens": 11,
+    "completion_tokens": 7,
+    "total_tokens": 18,
+    "completion_tokens_details": {
+     "text_tokens": 7,
+     "reasoning_tokens": 5
+    },
+    "cost": 0.000106
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "qwen/qwen-3.7-flash",
+   "state": "ok",
+   "ms": 545,
+   "model_returned": "qwen/qwen-3.7-flash",
+   "usage": {
+    "prompt_tokens": 11,
+    "completion_tokens": 5,
+    "total_tokens": 16,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 11
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5,
+     "reasoning_tokens": 5
+    },
+    "cost": 6.2e-06
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "qwen/qwen-3.7-max",
+   "state": "ok",
+   "ms": 870,
+   "model_returned": "qwen/qwen-3.7-max",
+   "usage": {
+    "prompt_tokens": 11,
+    "completion_tokens": 5,
+    "total_tokens": 16,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.000117
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "qwen/qwen-3.7-plus",
+   "state": "ok",
+   "ms": 828,
+   "model_returned": "qwen/qwen-3.7-plus",
+   "usage": {
+    "prompt_tokens": 11,
+    "completion_tokens": 5,
+    "total_tokens": 16,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 11
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5,
+     "reasoning_tokens": 5
+    },
+    "cost": 3.72e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "qwen/qwen-3.8-27b",
+   "state": "ok",
+   "ms": 543,
+   "model_returned": "qwen/qwen-3.8-27b",
+   "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 5,
+    "total_tokens": 67,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 62
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.0001599
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "qwen/qwen-3.8-flash",
+   "state": "ok",
+   "ms": 733,
+   "model_returned": "qwen/qwen-3.8-flash",
+   "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 5,
+    "total_tokens": 67,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 62
+    },
+    "completion_tokens_details": {
+     "text_tokens": 0,
+     "reasoning_tokens": 5
+    },
+    "cost": 4.7325e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "qwen/qwen-3.8-max",
+   "state": "ok",
+   "ms": 1197,
+   "model_returned": "qwen/qwen-3.8-max",
+   "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 5,
+    "total_tokens": 67,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 62
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5,
+     "reasoning_tokens": 5
+    },
+    "cost": 0.000693
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "qwen/qwen4-35b-a3b",
+   "state": "ok",
+   "ms": 582,
+   "model_returned": "qwen/qwen4-35b-a3b",
+   "usage": {
+    "prompt_tokens": 23,
+    "completion_tokens": 5,
+    "total_tokens": 28,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 23
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 2.12e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "qwen/qwen4-max",
+   "state": "ok",
+   "ms": 1364,
+   "model_returned": "qwen/qwen4-max",
+   "usage": {
+    "prompt_tokens": 23,
+    "completion_tokens": 5,
+    "total_tokens": 28,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 23
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.000247
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "stepfun/step-3.7-flash",
+   "state": "ok",
+   "ms": 736,
+   "model_returned": "stepfun/step-3.7-flash",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "total_tokens": 18,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "cost": 5.805e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "stepfun/step-5",
+   "state": "ok",
+   "ms": 630,
+   "model_returned": "stepfun/step-5",
+   "usage": {
+    "prompt_tokens": 12,
+    "completion_tokens": 5,
+    "total_tokens": 17,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.000138
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "stepfun/step-5-preview",
+   "state": "ok",
+   "ms": 626,
+   "model_returned": "stepfun/step-5-preview",
+   "usage": {
+    "prompt_tokens": 12,
+    "completion_tokens": 5,
+    "total_tokens": 17,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.0001288
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "teleai/xing4.1-preview",
+   "state": "ok",
+   "ms": 475,
+   "model_returned": "teleai/xing4.1-preview",
+   "usage": {
+    "prompt_tokens": 6,
+    "completion_tokens": 7,
+    "total_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 6
+    },
+    "completion_tokens_details": {
+     "text_tokens": 7,
+     "reasoning_tokens": 5
+    },
+    "cost": 5.1e-06
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "tencent/hy4",
+   "state": "ok",
+   "ms": 1467,
+   "model_returned": "tencent/hy4",
+   "usage": {
+    "prompt_tokens": 22,
+    "completion_tokens": 5,
+    "total_tokens": 27,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.0001332
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "tencent/hy4-flash",
+   "state": "ok",
+   "ms": 981,
+   "model_returned": "tencent/hy4-flash",
+   "usage": {
+    "prompt_tokens": 22,
+    "completion_tokens": 5,
+    "total_tokens": 27,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 1.26e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "tencent/hy4-preview",
+   "state": "ok",
+   "ms": 1619,
+   "model_returned": "tencent/hy4-preview",
+   "usage": {
+    "prompt_tokens": 22,
+    "completion_tokens": 5,
+    "total_tokens": 27,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "cost": 0.00018648
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "xiaomi/mimo-v2.6-flash",
+   "state": "ok",
+   "ms": 1178,
+   "model_returned": "xiaomi/mimo-v2.6-flash",
+   "usage": {
+    "prompt_tokens": 8,
+    "completion_tokens": 5,
+    "total_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4
+    },
+    "cost": 1.895e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "xiaomi/mimo-v2.6-pro",
+   "state": "ok",
+   "ms": 727,
+   "model_returned": "xiaomi/mimo-v2.6-pro",
+   "usage": {
+    "prompt_tokens": 8,
+    "completion_tokens": 5,
+    "total_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7
+    },
+    "cost": 5.103e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "z-ai/glm-5",
+   "state": "ok",
+   "ms": 1209,
+   "model_returned": "z-ai/glm-5",
+   "usage": {
+    "prompt_tokens": 6,
+    "completion_tokens": 6,
+    "total_tokens": 12,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    },
+    "cost": 7.92e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "z-ai/glm-5.1",
+   "state": "ok",
+   "ms": 1003,
+   "model_returned": "z-ai/glm-5.1",
+   "usage": {
+    "prompt_tokens": 6,
+    "completion_tokens": 6,
+    "total_tokens": 12,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    },
+    "cost": 0.000117
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "z-ai/glm-5.2",
+   "state": "ok",
+   "ms": 1459,
+   "model_returned": "z-ai/glm-5.2",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "total_tokens": 18,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    },
+    "cost": 0.0001342
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "z-ai/glm-5.3",
+   "state": "ok",
+   "ms": 1279,
+   "model_returned": "z-ai/glm-5.3",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "total_tokens": 18,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "cost": 0.000244
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "z-ai/glm-5.3-flash",
+   "state": "ok",
+   "ms": 2842,
+   "model_returned": "z-ai/glm-5.3-flash",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "total_tokens": 18,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "cost": 9.76e-06
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "z-ai/glm-5.3-flashx",
+   "state": "ok",
+   "ms": 1694,
+   "model_returned": "z-ai/glm-5.3-flashx",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "total_tokens": 18,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 4.4835e-05
+   },
+   "empty": false
+  },
+  {
+   "platform": "tp",
+   "id": "z-ai/glm-5.4",
+   "state": "ok",
+   "ms": 2710,
+   "model_returned": "z-ai/glm-5.4",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "total_tokens": 18,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 13,
+     "image_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "cost": 0.0001586
+   },
+   "empty": false
+  },
+  {
+   "platform": "ds",
+   "id": "deepseek-flash",
+   "state": "ok",
+   "ms": 384,
+   "model_returned": "deepseek-flash",
+   "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 5,
+    "total_tokens": 36,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 31
+   },
+   "empty": false
+  },
+  {
+   "platform": "ds",
+   "id": "deepseek-v4-pro",
+   "state": "ok",
+   "ms": 1125,
+   "model_returned": "deepseek-v4-pro",
+   "usage": {
+    "prompt_tokens": 84,
+    "completion_tokens": 5,
+    "total_tokens": 89,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 84
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax-M2.5",
+   "state": "ok",
+   "ms": 1142,
+   "model_returned": "MiniMax-M2.5",
+   "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 104,
+    "completion_tokens": 65,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 56
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax/MiniMax-M2.1",
+   "state": "ok",
+   "ms": 971,
+   "model_returned": "MiniMax/MiniMax-M2.1",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "prompt_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    },
+    "total_tokens": 44
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax/MiniMax-M2.5",
+   "state": "ok",
+   "ms": 813,
+   "model_returned": "MiniMax/MiniMax-M2.5",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "prompt_tokens": 44,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    },
+    "total_tokens": 49
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax/MiniMax-M2.7",
+   "state": "ok",
+   "ms": 807,
+   "model_returned": "MiniMax/MiniMax-M2.7",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "prompt_tokens": 44,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    },
+    "total_tokens": 49
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax/MiniMax-M3",
+   "state": "ok",
+   "ms": 1441,
+   "model_returned": "MiniMax/MiniMax-M3",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 4
+    },
+    "prompt_tokens": 199,
+    "prompt_tokens_details": {
+     "cached_tokens": 192
+    },
+    "total_tokens": 204
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax/MiniMax-M3.1-Flash",
+   "state": "ok",
+   "ms": 1062,
+   "model_returned": "MiniMax/MiniMax-M3.1-Flash",
+   "usage": {
+    "total_tokens": 208,
+    "prompt_tokens": 203,
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 4
+    },
+    "prompt_tokens_details": {
+     "cached_tokens": 192
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax/MiniMax-M4",
+   "state": "ok",
+   "ms": 1444,
+   "model_returned": "MiniMax/MiniMax-M4",
+   "usage": {
+    "total_tokens": 204,
+    "prompt_tokens": 199,
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 4
+    },
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax/speech-02-hd",
+   "state": "ok",
+   "ms": 742,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax/speech-02-turbo",
+   "state": "ok",
+   "ms": 499,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax/speech-2.8-hd",
+   "state": "ok",
+   "ms": 354,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "MiniMax/speech-2.8-turbo",
+   "state": "ok",
+   "ms": 397,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "Xing/Xing4.1-Preview",
+   "state": "http400",
+   "ms": 463,
+   "msg": "{\"code\":\"InvalidParameter\",\"message\":\"The product is not activated, please confirm that you have activated products and try again after acti"
+  },
+  {
+   "platform": "qwen",
+   "id": "ZHIPU/GLM-5",
+   "state": "ok",
+   "ms": 1364,
+   "model_returned": "zhipu/glm-5",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    },
+    "prompt_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 18
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "ZHIPU/GLM-5.1",
+   "state": "ok",
+   "ms": 1050,
+   "model_returned": "zhipu/glm-5.1",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    },
+    "prompt_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 18
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "ZHIPU/GLM-5.2",
+   "state": "ok",
+   "ms": 1215,
+   "model_returned": "zhipu/glm-5.2",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    },
+    "prompt_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 18
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "ZHIPU/GLM-5.3",
+   "state": "ok",
+   "ms": 1416,
+   "model_returned": "zhipu/glm-5.3",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    },
+    "prompt_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 18
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "ZHIPU/GLM-5.3-Flash",
+   "state": "ok",
+   "ms": 1118,
+   "model_returned": "ZHIPU/GLM-5.3-Flash",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "prompt_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 18
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "ZHIPU/GLM-5.3-FlashX",
+   "state": "ok",
+   "ms": 1079,
+   "model_returned": "ZHIPU/GLM-5.3-FlashX",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    },
+    "prompt_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 18
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "ZHIPU/GLM-5.4",
+   "state": "ok",
+   "ms": 1113,
+   "model_returned": "ZHIPU/GLM-5.4",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "prompt_tokens": 13,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 18
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "antdigital/Ling-3.1-flash",
+   "state": "http400",
+   "ms": 566,
+   "msg": "{\"code\":\"InvalidParameter\",\"message\":\"The product is not activated, please confirm that you have activated products and try again after acti"
+  },
+  {
+   "platform": "qwen",
+   "id": "cmaas-glm-5.3",
+   "state": "auth403",
+   "ms": 285,
+   "msg": "Access to model denied. Please make sure you are eligible for using the model."
+  },
+  {
+   "platform": "qwen",
+   "id": "cmaas-qwen3.8-flash",
+   "state": "auth403",
+   "ms": 312,
+   "msg": "Model access denied"
+  },
+  {
+   "platform": "qwen",
+   "id": "deepseek-r1-distill-llama-70b",
+   "state": "auth403",
+   "ms": 256,
+   "msg": "Access denied"
+  },
+  {
+   "platform": "qwen",
+   "id": "deepseek-r1-distill-qwen-1.5b",
+   "state": "ok",
+   "ms": 694,
+   "model_returned": "deepseek-r1-distill-qwen-1.5b",
+   "usage": {
+    "prompt_tokens": 4,
+    "completion_tokens": 73,
+    "total_tokens": 77
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "deepseek-v4-flash-0731",
+   "state": "ok",
+   "ms": 1108,
+   "model_returned": "deepseek-v4-flash-0731",
+   "usage": {
+    "prompt_tokens": 84,
+    "total_tokens": 89,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "deepseek-v4-pro",
+   "state": "ok",
+   "ms": 1280,
+   "model_returned": "deepseek-v4-pro",
+   "usage": {
+    "prompt_tokens": 5,
+    "total_tokens": 10,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "deepseek-v4-pro-0813",
+   "state": "ok",
+   "ms": 808,
+   "model_returned": "deepseek-v4-pro-0813",
+   "usage": {
+    "prompt_tokens": 84,
+    "total_tokens": 89,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "deepseek-v4.1-flash",
+   "state": "ok",
+   "ms": 1227,
+   "model_returned": "deepseek-v4.1-flash",
+   "usage": {
+    "prompt_tokens": 31,
+    "total_tokens": 36,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 0,
+     "text_tokens": 31
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "text_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "deepseek-v4.1-flash-1017",
+   "state": "ok",
+   "ms": 726,
+   "model_returned": "deepseek-v4.1-flash-1017",
+   "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 6,
+    "total_tokens": 37,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 0,
+     "text_tokens": 31
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "text_tokens": 1
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 31
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "deepseek-v4.1-flash-1214",
+   "state": "ok",
+   "ms": 646,
+   "model_returned": "deepseek-v4.1-flash-1214",
+   "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 5,
+    "total_tokens": 36,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 0,
+     "text_tokens": 31
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5,
+     "text_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 31
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "fun-asr-flash-2026-06-15",
+   "state": "http400",
+   "ms": 275,
+   "msg": "{}"
+  },
+  {
+   "platform": "qwen",
+   "id": "glm-5",
+   "state": "ok",
+   "ms": 3081,
+   "model_returned": "glm-5",
+   "usage": {
+    "prompt_tokens": 6,
+    "total_tokens": 141,
+    "completion_tokens": 135,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 132
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "glm-5.1",
+   "state": "ok",
+   "ms": 3006,
+   "model_returned": "glm-5.1",
+   "usage": {
+    "prompt_tokens": 6,
+    "total_tokens": 269,
+    "completion_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 256
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "glm-5.2",
+   "state": "ok",
+   "ms": 1039,
+   "model_returned": "glm-5.2",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "glm-5.2-fast-preview",
+   "state": "ok",
+   "ms": 2344,
+   "model_returned": "glm-5.2-fast-preview",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 19,
+    "completion_tokens": 6,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "glm-5.3",
+   "state": "ok",
+   "ms": 1003,
+   "model_returned": "glm-5.3",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "glm-5.3-prime",
+   "state": "ok",
+   "ms": 1554,
+   "model_returned": "glm-5.3-prime",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "glm-5.4",
+   "state": "ok",
+   "ms": 1656,
+   "model_returned": "glm-5.4",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 0,
+     "text_tokens": 13
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "gui-plus",
+   "state": "ok",
+   "ms": 433,
+   "model_returned": "gui-plus",
+   "usage": {
+    "prompt_tokens": 20,
+    "completion_tokens": 4,
+    "total_tokens": 24,
+    "prompt_tokens_details": {
+     "text_tokens": 20
+    },
+    "completion_tokens_details": {
+     "text_tokens": 4
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "gui-plus-2026-02-26",
+   "state": "ok",
+   "ms": 454,
+   "model_returned": "gui-plus-2026-02-26",
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 5,
+    "total_tokens": 14,
+    "completion_tokens_details": {
+     "text_tokens": 5
+    },
+    "prompt_tokens_details": {
+     "text_tokens": 9
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi-k2.5",
+   "state": "ok",
+   "ms": 469,
+   "model_returned": "kimi-k2.5",
+   "usage": {
+    "prompt_tokens": 10,
+    "total_tokens": 15,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 10
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi-k2.6",
+   "state": "ok",
+   "ms": 516,
+   "model_returned": "kimi-k2.6",
+   "usage": {
+    "prompt_tokens": 10,
+    "total_tokens": 15,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 10
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi-k2.7-code",
+   "state": "ok",
+   "ms": 1047,
+   "model_returned": "kimi-k2.7-code",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 76,
+    "completion_tokens": 67,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 9
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 51,
+     "text_tokens": 16
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi-k3",
+   "state": "ok",
+   "ms": 699,
+   "model_returned": "kimi-k3",
+   "usage": {
+    "prompt_tokens": 86,
+    "total_tokens": 91,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 86
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi-k3.1-pro",
+   "state": "ok",
+   "ms": 13919,
+   "model_returned": "kimi-k3.1-pro",
+   "usage": {
+    "prompt_tokens": 86,
+    "completion_tokens": 5,
+    "total_tokens": 91,
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    },
+    "prompt_tokens_details": {
+     "text_tokens": 86,
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi/kimi-k2.6",
+   "state": "ok",
+   "ms": 881,
+   "model_returned": "kimi/kimi-k2.6",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 8,
+    "prompt_tokens_details": {
+     "cached_tokens": 8
+    },
+    "total_tokens": 13
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi/kimi-k2.7-code",
+   "state": "ok",
+   "ms": 703,
+   "model_returned": "kimi/kimi-k2.7-code",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 8,
+    "prompt_tokens_details": {
+     "cached_tokens": 8
+    },
+    "total_tokens": 13
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi/kimi-k2.7-code-highspeed",
+   "state": "ok",
+   "ms": 882,
+   "model_returned": "kimi/kimi-k2.7-code-highspeed",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 8,
+    "prompt_tokens_details": {
+     "cached_tokens": 8
+    },
+    "total_tokens": 13
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi/kimi-k2.8-preview",
+   "state": "ok",
+   "ms": 755,
+   "model_returned": "kimi/kimi-k2.8-preview",
+   "usage": {
+    "prompt_tokens": 86,
+    "completion_tokens": 5,
+    "total_tokens": 91,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi/kimi-k3",
+   "state": "ok",
+   "ms": 2815,
+   "model_returned": "kimi/kimi-k3",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 86,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 91
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi/kimi-k3.1-pro",
+   "state": "ok",
+   "ms": 890,
+   "model_returned": "kimi/kimi-k3.1-pro",
+   "usage": {
+    "prompt_tokens": 86,
+    "completion_tokens": 5,
+    "total_tokens": 91,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "kimi/kimi-k3.1-pro-highspeed",
+   "state": "ok",
+   "ms": 875,
+   "model_returned": "kimi/kimi-k3.1-pro-highspeed",
+   "usage": {
+    "prompt_tokens": 86,
+    "completion_tokens": 5,
+    "total_tokens": 91,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-1.8b-chat",
+   "state": "http404",
+   "ms": 335,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-1.8b-longcontext-chat",
+   "state": "http404",
+   "ms": 217,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-14b-chat",
+   "state": "http404",
+   "ms": 341,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-72b-chat",
+   "state": "http404",
+   "ms": 233,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-7b-chat",
+   "state": "http404",
+   "ms": 359,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-audio-3.0-asr-flash",
+   "state": "http400",
+   "ms": 366,
+   "msg": "{}"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-audio-3.0-realtime-flash",
+   "state": "ok",
+   "ms": 365,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-audio-3.0-realtime-plus",
+   "state": "ok",
+   "ms": 369,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-audio-3.1-realtime-flash",
+   "state": "ok",
+   "ms": 275,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-audio-3.1-realtime-plus",
+   "state": "auth403",
+   "ms": 309,
+   "msg": "Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \"use free tier only\" mode in the mana"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-deep-research",
+   "state": "http404",
+   "ms": 418,
+   "msg": "Unsupported model `qwen-deep-research` for OpenAI compatibility mode."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-deep-research-2025-12-15",
+   "state": "ok",
+   "ms": 4046,
+   "model_returned": "qwen-deep-research-2025-12-15",
+   "usage": {
+    "prompt_tokens": 2,
+    "completion_tokens": 68,
+    "total_tokens": 70
+   },
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-deep-search-planning",
+   "state": "ok",
+   "ms": 660,
+   "model_returned": "qwen-deep-search-planning",
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 5,
+    "total_tokens": 14,
+    "completion_tokens_details": {
+     "reasoning_tokens": 3
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-doc-turbo",
+   "state": "ok",
+   "ms": 569,
+   "model_returned": "qwen-doc-turbo",
+   "usage": {
+    "prompt_tokens": 1,
+    "completion_tokens": 5,
+    "total_tokens": 6,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-flash",
+   "state": "ok",
+   "ms": 409,
+   "model_returned": "qwen-flash",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-flash-2025-07-28",
+   "state": "ok",
+   "ms": 452,
+   "model_returned": "qwen-flash-2025-07-28",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-flash-character",
+   "state": "ok",
+   "ms": 543,
+   "model_returned": "qwen-flash-character",
+   "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 5,
+    "total_tokens": 67,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-flash-character-2026-02-26",
+   "state": "ok",
+   "ms": 517,
+   "model_returned": "qwen-flash-character-2026-02-26",
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 5,
+    "total_tokens": 14,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-image-2.0",
+   "state": "http400",
+   "ms": 280,
+   "msg": "{\"request_id\":\"15a3ab3e-b80a-9377-9746-031f01207b5a\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-image-2.0-2026-03-03",
+   "state": "http400",
+   "ms": 328,
+   "msg": "{\"request_id\":\"5460abe7-8d45-91d6-945f-64bab5d728c2\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-image-2.0-pro",
+   "state": "http400",
+   "ms": 312,
+   "msg": "{\"request_id\":\"c9352f9a-9fd8-9f3e-9d1a-713fc44b1bc8\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-image-2.0-pro-2026-03-03",
+   "state": "http400",
+   "ms": 348,
+   "msg": "{\"request_id\":\"c2db2ceb-0f9b-9fb6-a6eb-22593a587ec3\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-image-2.0-pro-2026-04-22",
+   "state": "http400",
+   "ms": 266,
+   "msg": "{\"request_id\":\"fc299ed6-021d-9dcd-b4c6-1237f0c2e3a9\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-image-2.0-pro-2026-06-22",
+   "state": "http400",
+   "ms": 354,
+   "msg": "{\"request_id\":\"56d1a401-a72a-9cb3-8061-ec64f30470af\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-image-2.1-pro",
+   "state": "http400",
+   "ms": 342,
+   "msg": "{\"request_id\":\"7f6199d7-6489-9f54-8690-af1314d18774\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-image-3.0",
+   "state": "http400",
+   "ms": 401,
+   "msg": "{\"request_id\":\"945a5330-d603-925e-b6c6-a6c1866fa8d2\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-image-3.0-pro",
+   "state": "http400",
+   "ms": 337,
+   "msg": "{\"request_id\":\"aafef07a-4259-9986-892b-743c9e731fd6\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-long",
+   "state": "ok",
+   "ms": 610,
+   "model_returned": "qwen-long",
+   "usage": {
+    "prompt_tokens": 1,
+    "completion_tokens": 5,
+    "total_tokens": 6
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-max",
+   "state": "ok",
+   "ms": 850,
+   "model_returned": "qwen-max",
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 5,
+    "total_tokens": 14,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-max-0107",
+   "state": "http404",
+   "ms": 340,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-max-1201",
+   "state": "ratelimit",
+   "ms": 228,
+   "msg": "Requests rate limit exceeded, please try again later. For details, see: https://help.aliyun.com/zh/model-studio/error-code#rate-limit"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-max-longcontext",
+   "state": "ok",
+   "ms": 609,
+   "model_returned": "qwen-max",
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 5,
+    "total_tokens": 14,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-mt-flash",
+   "state": "ok",
+   "ms": 349,
+   "model_returned": "qwen-mt-flash",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-mt-lite",
+   "state": "ok",
+   "ms": 377,
+   "model_returned": "qwen-mt-lite",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-mt-plus",
+   "state": "ok",
+   "ms": 417,
+   "model_returned": "qwen-mt-plus",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-mt-uni",
+   "state": "auth403",
+   "ms": 249,
+   "msg": "Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \"use free tier only\" mode in the mana"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-plus",
+   "state": "ok",
+   "ms": 572,
+   "model_returned": "qwen-plus",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-plus-2025-01-25",
+   "state": "ok",
+   "ms": 431,
+   "model_returned": "qwen-plus-2025-01-25",
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 1,
+    "total_tokens": 10
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-plus-2025-04-28",
+   "state": "ok",
+   "ms": 583,
+   "model_returned": "qwen-plus-2025-04-28",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-plus-2025-07-14",
+   "state": "ok",
+   "ms": 450,
+   "model_returned": "qwen-plus-2025-07-14",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-plus-2025-11-05",
+   "state": "ok",
+   "ms": 563,
+   "model_returned": "qwen-plus-2025-11-05",
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 5,
+    "total_tokens": 14
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-plus-2025-12-01",
+   "state": "ok",
+   "ms": 577,
+   "model_returned": "qwen-plus-2025-12-01",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-plus-character",
+   "state": "ok",
+   "ms": 708,
+   "model_returned": "qwen-plus-character",
+   "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 5,
+    "total_tokens": 67,
+    "prompt_tokens_details": {
+     "cached_tokens": 48
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-plus-latest",
+   "state": "ok",
+   "ms": 519,
+   "model_returned": "qwen-plus-latest",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-turbo-0919",
+   "state": "http404",
+   "ms": 307,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-turbo-2024-11-01",
+   "state": "auth403",
+   "ms": 335,
+   "msg": "Access denied"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-vl-ocr",
+   "state": "ok",
+   "ms": 391,
+   "model_returned": "qwen-vl-ocr",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "text_tokens": 9
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen-vl-ocr-2025-11-20",
+   "state": "ok",
+   "ms": 413,
+   "model_returned": "qwen-vl-ocr-2025-11-20",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "text_tokens": 9
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen1.5-0.5b-chat",
+   "state": "http404",
+   "ms": 277,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen1.5-1.8b-chat",
+   "state": "http404",
+   "ms": 261,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen1.5-110b-chat",
+   "state": "http404",
+   "ms": 314,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen1.5-14b-chat",
+   "state": "http404",
+   "ms": 310,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen1.5-32b-chat",
+   "state": "http404",
+   "ms": 317,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen1.5-72b-chat",
+   "state": "http404",
+   "ms": 401,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen1.5-7b-chat",
+   "state": "http404",
+   "ms": 431,
+   "msg": "The model `qwen1.5-7b-chat` does not exist or you do not have access to it."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen2-0.5b-instruct",
+   "state": "http404",
+   "ms": 245,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen2-1.5b-instruct",
+   "state": "http404",
+   "ms": 287,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen2-57b-a14b-instruct",
+   "state": "http404",
+   "ms": 307,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen2-7b-instruct",
+   "state": "http404",
+   "ms": 429,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen2.5-0.5b-instruct",
+   "state": "auth403",
+   "ms": 342,
+   "msg": "Access denied"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen2.5-1.5b-instruct",
+   "state": "auth403",
+   "ms": 421,
+   "msg": "Access denied"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen2.5-math-1.5b-instruct",
+   "state": "http404",
+   "ms": 390,
+   "msg": "Model not exist."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-asr-flash-realtime",
+   "state": "ok",
+   "ms": 228,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-coder-flash",
+   "state": "ok",
+   "ms": 562,
+   "model_returned": "qwen3-coder-flash",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-coder-flash-2025-07-28",
+   "state": "ok",
+   "ms": 556,
+   "model_returned": "qwen3-coder-flash-2025-07-28",
+   "usage": {
+    "prompt_tokens": 9,
+    "total_tokens": 14,
+    "completion_tokens": 5
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-livetranslate-flash",
+   "state": "http400",
+   "ms": 423,
+   "msg": "Range of max_tokens should be [10, 16384]"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-livetranslate-flash-2025-12-01",
+   "state": "http400",
+   "ms": 386,
+   "msg": "Range of max_tokens should be [10, 16384]"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-omni-flash",
+   "state": "ok",
+   "ms": 516,
+   "model_returned": "qwen3-omni-flash",
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 5,
+    "total_tokens": 14,
+    "prompt_tokens_details": {
+     "text_tokens": 9
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-omni-flash-realtime-2025-09-15",
+   "state": "ok",
+   "ms": 396,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-s2s-flash-realtime-2025-09-22",
+   "state": "ok",
+   "ms": 494,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-tts-flash",
+   "state": "http400",
+   "ms": 526,
+   "msg": "The voice property is required."
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-tts-flash-realtime",
+   "state": "http400",
+   "ms": 368,
+   "msg": "{\"status_message\":\"Invalid message type: \",\"status_name\":\"InvalidParameter\"}"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3-vl-plus",
+   "state": "ok",
+   "ms": 569,
+   "model_returned": "qwen3-vl-plus",
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 5,
+    "total_tokens": 14,
+    "completion_tokens_details": {
+     "text_tokens": 5
+    },
+    "prompt_tokens_details": {
+     "text_tokens": 9,
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-122b-a10b",
+   "state": "ok",
+   "ms": 1389,
+   "model_returned": "qwen3.5-122b-a10b",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 145,
+    "completion_tokens": 134,
+    "completion_tokens_details": {
+     "reasoning_tokens": 125,
+     "text_tokens": 134
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-27b",
+   "state": "ok",
+   "ms": 2005,
+   "model_returned": "qwen3.5-27b",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 149,
+    "completion_tokens": 138,
+    "prompt_tokens_details": {
+     "text_tokens": 11
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 130,
+     "text_tokens": 8
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-35b-a3b",
+   "state": "ok",
+   "ms": 3781,
+   "model_returned": "qwen3.5-35b-a3b",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 225,
+    "completion_tokens": 214,
+    "completion_tokens_details": {
+     "reasoning_tokens": 205,
+     "text_tokens": 214
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-397b-a17b",
+   "state": "ok",
+   "ms": 23201,
+   "model_returned": "qwen3.5-397b-a17b",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 1170,
+    "completion_tokens": 1159,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1150,
+     "text_tokens": 1159
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-flash",
+   "state": "ok",
+   "ms": 2744,
+   "model_returned": "qwen3.5-flash",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 180,
+    "completion_tokens": 169,
+    "completion_tokens_details": {
+     "reasoning_tokens": 160,
+     "text_tokens": 169
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-flash-2026-02-23",
+   "state": "ok",
+   "ms": 4365,
+   "model_returned": "qwen3.5-flash-2026-02-23",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 303,
+    "completion_tokens": 292,
+    "completion_tokens_details": {
+     "reasoning_tokens": 283,
+     "text_tokens": 292
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-livetranslate-flash-realtime",
+   "state": "ok",
+   "ms": 243,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-livetranslate-flash-realtime-2026-05-19",
+   "state": "ok",
+   "ms": 236,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-ocr",
+   "state": "ok",
+   "ms": 381,
+   "model_returned": "qwen3.5-ocr",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "text_tokens": 13
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-omni-flash",
+   "state": "ok",
+   "ms": 468,
+   "model_returned": "qwen3.5-omni-flash",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "text_tokens": 13
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-omni-flash-2026-03-15",
+   "state": "ok",
+   "ms": 441,
+   "model_returned": "qwen3.5-omni-flash-2026-03-15",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "text_tokens": 13
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-omni-flash-realtime",
+   "state": "ok",
+   "ms": 265,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-omni-flash-realtime-2026-03-15",
+   "state": "ok",
+   "ms": 300,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-omni-plus",
+   "state": "ok",
+   "ms": 2164,
+   "model_returned": "qwen3.5-omni-plus",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "text_tokens": 13
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-omni-plus-2026-03-15",
+   "state": "ok",
+   "ms": 2309,
+   "model_returned": "qwen3.5-omni-plus-2026-03-15",
+   "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 18,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "text_tokens": 13
+    },
+    "completion_tokens_details": {
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-omni-plus-realtime",
+   "state": "ok",
+   "ms": 239,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-omni-plus-realtime-2026-03-15",
+   "state": "ok",
+   "ms": 275,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-plus",
+   "state": "err",
+   "ms": 90181,
+   "msg": "TimeoutError: The read operation timed out"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-plus-2026-02-15",
+   "state": "ok",
+   "ms": 32337,
+   "model_returned": "qwen3.5-plus-2026-02-15",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 1641,
+    "completion_tokens": 1630,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1618,
+     "text_tokens": 1630
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.5-plus-2026-04-20",
+   "state": "ok",
+   "ms": 4168,
+   "model_returned": "qwen3.5-plus-2026-04-20",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 247,
+    "completion_tokens": 236,
+    "completion_tokens_details": {
+     "reasoning_tokens": 231,
+     "text_tokens": 236
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.6-27b",
+   "state": "ok",
+   "ms": 4364,
+   "model_returned": "qwen3.6-27b",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 302,
+    "completion_tokens": 291,
+    "completion_tokens_details": {
+     "reasoning_tokens": 281,
+     "text_tokens": 291
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.6-35b-a3b",
+   "state": "ok",
+   "ms": 4872,
+   "model_returned": "qwen3.6-35b-a3b",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 393,
+    "completion_tokens": 382,
+    "completion_tokens_details": {
+     "reasoning_tokens": 373,
+     "text_tokens": 382
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.6-flash",
+   "state": "ok",
+   "ms": 3126,
+   "model_returned": "qwen3.6-flash",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 317,
+    "completion_tokens": 306,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 11
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 298,
+     "text_tokens": 306
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.6-flash-2026-04-16",
+   "state": "ok",
+   "ms": 4257,
+   "model_returned": "qwen3.6-flash-2026-04-16",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 418,
+    "completion_tokens": 407,
+    "completion_tokens_details": {
+     "reasoning_tokens": 400,
+     "text_tokens": 407
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.6-plus",
+   "state": "ok",
+   "ms": 5425,
+   "model_returned": "qwen3.6-plus",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 302,
+    "completion_tokens": 291,
+    "completion_tokens_details": {
+     "reasoning_tokens": 279,
+     "text_tokens": 291
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.6-plus-2026-04-02",
+   "state": "ok",
+   "ms": 5033,
+   "model_returned": "qwen3.6-plus-2026-04-02",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 278,
+    "completion_tokens": 267,
+    "completion_tokens_details": {
+     "reasoning_tokens": 256,
+     "text_tokens": 267
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-flash",
+   "state": "ok",
+   "ms": 4241,
+   "model_returned": "qwen3.7-flash",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 350,
+    "completion_tokens": 339,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 11
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 332,
+     "text_tokens": 339
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-flash-2026-07-15",
+   "state": "ok",
+   "ms": 5712,
+   "model_returned": "qwen3.7-flash-2026-07-15",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 478,
+    "completion_tokens": 467,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 11
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 460,
+     "text_tokens": 467
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-max",
+   "state": "ok",
+   "ms": 3997,
+   "model_returned": "qwen3.7-max",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 314,
+    "completion_tokens": 303,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 293
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-max-2026-05-17",
+   "state": "ok",
+   "ms": 1871,
+   "model_returned": "qwen3.7-max-2026-05-17",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 307,
+    "completion_tokens": 296,
+    "completion_tokens_details": {
+     "reasoning_tokens": 290
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-max-2026-05-20",
+   "state": "ok",
+   "ms": 5978,
+   "model_returned": "qwen3.7-max-2026-05-20",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 544,
+    "completion_tokens": 533,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 517
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-max-2026-06-08",
+   "state": "ok",
+   "ms": 3831,
+   "model_returned": "qwen3.7-max-2026-06-08",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 332,
+    "completion_tokens": 321,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 11
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 304,
+     "text_tokens": 321
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-max-preview",
+   "state": "ok",
+   "ms": 3195,
+   "model_returned": "qwen3.7-max-preview",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 165,
+    "completion_tokens": 154,
+    "completion_tokens_details": {
+     "reasoning_tokens": 148
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-plus",
+   "state": "ok",
+   "ms": 8767,
+   "model_returned": "qwen3.7-plus",
+   "usage": {
+    "prompt_tokens": 11,
+    "total_tokens": 404,
+    "completion_tokens": 393,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 11
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 384,
+     "text_tokens": 393
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-plus-2026-05-26",
+   "state": "ok",
+   "ms": 4290,
+   "model_returned": "qwen3.7-plus-2026-05-26",
+   "usage": {
+    "prompt_tokens": 11,
+    "completion_tokens": 170,
+    "total_tokens": 181,
+    "prompt_tokens_details": {
+     "text_tokens": 11
+    },
+    "completion_tokens_details": {
+     "text_tokens": 3,
+     "reasoning_tokens": 166
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-text-embedding",
+   "state": "http400",
+   "ms": 321,
+   "msg": "{\"code\":\"InvalidParameter\",\"message\":\"<400> InternalError.Algo.InvalidParameter: Field required: input.contents\",\"request_id\":\"ffb09f05-5521"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-text-embedding-flash",
+   "state": "http400",
+   "ms": 246,
+   "msg": "{\"code\":\"InvalidParameter\",\"message\":\"<400> InternalError.Algo.InvalidParameter: Field required: input.contents\",\"request_id\":\"a6f786d5-2a35"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.7-text-rerank",
+   "state": "http400",
+   "ms": 235,
+   "msg": "url error, please check url！ For details, see: https://help.aliyun.com/zh/model-studio/error-code#error-url"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.8-2.4t-a95b",
+   "state": "ok",
+   "ms": 2611,
+   "model_returned": "qwen3.8-2.4t-a95b",
+   "usage": {
+    "prompt_tokens": 62,
+    "total_tokens": 90,
+    "completion_tokens": 28,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 62
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 24,
+     "text_tokens": 28
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.8-27b",
+   "state": "ok",
+   "ms": 864,
+   "model_returned": "qwen3.8-27b",
+   "usage": {
+    "prompt_tokens": 62,
+    "total_tokens": 104,
+    "completion_tokens": 42,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 62
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 37
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.8-flash",
+   "state": "ok",
+   "ms": 889,
+   "model_returned": "qwen3.8-flash",
+   "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 24,
+    "total_tokens": 86,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 62
+    },
+    "completion_tokens_details": {
+     "text_tokens": 3,
+     "reasoning_tokens": 20
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.8-livetranslate-flash-realtime",
+   "state": "auth403",
+   "ms": 222,
+   "msg": "Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \"use free tier only\" mode in the mana"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.8-max",
+   "state": "ok",
+   "ms": 2419,
+   "model_returned": "qwen3.8-max",
+   "usage": {
+    "prompt_tokens": 62,
+    "total_tokens": 101,
+    "completion_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 62
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 35,
+     "text_tokens": 39
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.8-max-0902",
+   "state": "ok",
+   "ms": 2739,
+   "model_returned": "qwen3.8-max-0902",
+   "usage": {
+    "prompt_tokens": 62,
+    "total_tokens": 93,
+    "completion_tokens": 31,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 62
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 28,
+     "text_tokens": 31
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.8-omni-flash",
+   "state": "auth403",
+   "ms": 223,
+   "msg": "Free quota exhausted. To continue accessing the model on a paid basis, please add funds or disable the \"use free tier only\" mode in the mana"
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen3.8-omni-flash-realtime",
+   "state": "ok",
+   "ms": 264,
+   "model_returned": null,
+   "usage": null,
+   "empty": true
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen4-35b-a3b",
+   "state": "ok",
+   "ms": 548,
+   "model_returned": "qwen4-35b-a3b",
+   "usage": {
+    "prompt_tokens": 23,
+    "total_tokens": 28,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 23
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "qwen4-max",
+   "state": "ok",
+   "ms": 1442,
+   "model_returned": "qwen4-max",
+   "usage": {
+    "prompt_tokens": 23,
+    "total_tokens": 28,
+    "completion_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 23
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "siliconflow/deepseek-r1-0528",
+   "state": "ok",
+   "ms": 1270,
+   "model_returned": "siliconflow/deepseek-r1-0528",
+   "usage": {
+    "prompt_tokens": 6,
+    "completion_tokens": 5,
+    "total_tokens": 11,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "siliconflow/deepseek-v3-0324",
+   "state": "ok",
+   "ms": 1166,
+   "model_returned": "siliconflow/deepseek-v3-0324",
+   "usage": {
+    "prompt_tokens": 4,
+    "completion_tokens": 5,
+    "total_tokens": 9,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "text_tokens": 5
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "siliconflow/deepseek-v3.1-terminus",
+   "state": "http503",
+   "ms": 1608,
+   "msg": "{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}"
+  },
+  {
+   "platform": "qwen",
+   "id": "siliconflow/deepseek-v3.2",
+   "state": "err",
+   "ms": 90285,
+   "msg": "TimeoutError: The read operation timed out"
+  },
+  {
+   "platform": "qwen",
+   "id": "stepfun/step-3.7-flash",
+   "state": "http400",
+   "ms": 838,
+   "msg": "The product is not activated, please confirm that you have activated products and try again after activation."
+  },
+  {
+   "platform": "qwen",
+   "id": "stepfun/step-5",
+   "state": "http400",
+   "ms": 309,
+   "msg": "{\"code\":\"InvalidParameter\",\"message\":\"The product is not activated, please confirm that you have activated products and try again after acti"
+  },
+  {
+   "platform": "qwen",
+   "id": "stepfun/step-5-preview",
+   "state": "http400",
+   "ms": 729,
+   "msg": "The product is not activated, please confirm that you have activated products and try again after activation."
+  },
+  {
+   "platform": "qwen",
+   "id": "tongyi-intent-detect-v3",
+   "state": "ok",
+   "ms": 385,
+   "model_returned": "tongyi-intent-detect-v3",
+   "usage": {
+    "prompt_tokens": 19,
+    "total_tokens": 21,
+    "completion_tokens": 2
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "tongyi-xiaomi-analysis-flash",
+   "state": "ok",
+   "ms": 505,
+   "model_returned": "tongyi-xiaomi-analysis-flash",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "total_tokens": 18,
+    "prompt_tokens_details": {
+     "cached_tokens": 3,
+     "image_tokens": 0,
+     "text_tokens": 13
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "tongyi-xiaomi-analysis-pro",
+   "state": "ok",
+   "ms": 558,
+   "model_returned": "tongyi-xiaomi-analysis-pro",
+   "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 2,
+    "total_tokens": 15,
+    "prompt_tokens_details": {
+     "cached_tokens": 1,
+     "image_tokens": 0,
+     "text_tokens": 13
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "unisound/unisound-u2",
+   "state": "http400",
+   "ms": 345,
+   "msg": "{\"code\":\"InvalidParameter\",\"message\":\"The product is not activated, please confirm that you have activated products and try again after acti"
+  },
+  {
+   "platform": "qwen",
+   "id": "vanchin/deepseek-ocr",
+   "state": "http500",
+   "ms": 413,
+   "msg": "The request processing has failed due to some unknown error."
+  },
+  {
+   "platform": "qwen",
+   "id": "vanchin/deepseek-r1",
+   "state": "ok",
+   "ms": 2260,
+   "model_returned": "vanchin/deepseek-r1",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 6,
+    "total_tokens": 11
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "vanchin/deepseek-v3",
+   "state": "ok",
+   "ms": 1584,
+   "model_returned": "vanchin/deepseek-v3",
+   "usage": {
+    "completion_tokens": 5,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "prompt_tokens": 5,
+    "reasoning_tokens": 0,
+    "total_tokens": 10
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "vanchin/deepseek-v3.1-terminus",
+   "state": "http500",
+   "ms": 306,
+   "msg": "The request processing has failed due to some unknown error."
+  },
+  {
+   "platform": "qwen",
+   "id": "vanchin/deepseek-v3.2-think",
+   "state": "http500",
+   "ms": 422,
+   "msg": "The request processing has failed due to some unknown error."
+  },
+  {
+   "platform": "qwen",
+   "id": "vanchin/deepseek-v4-pro",
+   "state": "ok",
+   "ms": 1598,
+   "model_returned": "vanchin/deepseek-v4-pro",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 5,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 10
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "vanchin/deepseek-v4-pro-0813",
+   "state": "ok",
+   "ms": 1605,
+   "model_returned": "vanchin/deepseek-v4-pro-0813",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 84,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 89
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "vanchin/deepseek-v4.1-flash",
+   "state": "ok",
+   "ms": 1465,
+   "model_returned": "vanchin/deepseek-v4.1-flash",
+   "usage": {
+    "cached_tokens": 0,
+    "completion_tokens": 5,
+    "prompt_tokens": 31,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 36
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "vanchin/deepseek-v4.1-flash-1017",
+   "state": "ok",
+   "ms": 1621,
+   "model_returned": "vanchin/deepseek-v4.1-flash-1017",
+   "usage": {
+    "cached_tokens": 0,
+    "completion_tokens": 5,
+    "prompt_tokens": 31,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 36
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "wan2.7-image",
+   "state": "http400",
+   "ms": 274,
+   "msg": "{\"request_id\":\"096af83b-8224-93d7-899b-e37fba0bba45\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "wan2.7-image-pro",
+   "state": "http400",
+   "ms": 299,
+   "msg": "{\"request_id\":\"d03b81ba-14de-9f63-ae6a-643f3f638bc4\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  },
+  {
+   "platform": "qwen",
+   "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+   "state": "ok",
+   "ms": 2041,
+   "model_returned": "mimo-v2.6-pro-ultraspeed",
+   "usage": {
+    "completion_tokens": 5,
+    "prompt_tokens": 8,
+    "total_tokens": 13,
+    "completion_tokens_details": {
+     "reasoning_tokens": 8
+    },
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "empty": false
+  },
+  {
+   "platform": "qwen",
+   "id": "z-image-turbo",
+   "state": "http400",
+   "ms": 261,
+   "msg": "{\"request_id\":\"631fd15e-318a-96b6-8170-688dabb57048\",\"code\":\"InvalidParameter\",\"message\":\"Input should be a valid list: input.messages.0.con"
+  }
+ ],
+ "callable": {
+  "deepseek/deepseek-v4.1-flash": [
+   "moat",
+   "tp"
+  ],
+  "xiaomi/mimo-v2.6-pro": [
+   "moat",
+   "tp"
+  ],
+  "xiaomi/mimo-v2.6-flash": [
+   "moat",
+   "tp"
+  ],
+  "z-ai/glm-5.3-flash": [
+   "moat",
+   "tp"
+  ],
+  "qwen/qwen4-max": [
+   "moat",
+   "tp"
+  ],
+  "zai-org/glm-5.3": [
+   "moat"
+  ],
+  "minimax/minimax-m4": [
+   "moat",
+   "qwen"
+  ],
+  "google/gemini-4-carbon": [
+   "moat"
+  ],
+  "google/gemini-4-argon": [
+   "moat"
+  ],
+  "deepseek/deepseek-v4-pro": [
+   "moat",
+   "tp"
+  ],
+  "qwen/qwen3.7-plus": [
+   "moat"
+  ],
+  "google/gemini-4-neon": [
+   "moat"
+  ],
+  "google/gemini-3.8-flash": [
+   "moat"
+  ],
+  "gpt-6.3-astra": [
+   "moat"
+  ],
+  "zai-org/glm-5.4": [
+   "moat"
+  ],
+  "recursive/flint-v1.1:free": [
+   "moat"
+  ],
+  "reflection/beam-contributor:free": [
+   "moat"
+  ],
+  "stealth/crux-alpha:free": [
+   "moat"
+  ],
+  "baidu/ernie-5.1": [
+   "tp"
+  ],
+  "baidu/ernie-5.5-flash-preview": [
+   "tp"
+  ],
+  "baidu/ernie-light-dt-1.0": [
+   "tp"
+  ],
+  "bytedance/seed-2.1-pro": [
+   "tp"
+  ],
+  "bytedance/seed-2.1-turbo": [
+   "tp"
+  ],
+  "deepseek/deepseek-v3.2": [
+   "tp"
+  ],
+  "deepseek/deepseek-v4-flash": [
+   "tp"
+  ],
+  "deepseek/deepseek-v4-flash-0731": [
+   "tp"
+  ],
+  "deepseek/deepseek-v4-pro-0813": [
+   "tp"
+  ],
+  "deepseek/deepseek-v4.1-flash-1017": [
+   "tp"
+  ],
+  "deepseek/deepseek-v4.1-flash-1214": [
+   "tp"
+  ],
+  "longcat-2.0": [
+   "tp"
+  ],
+  "minimax/m3": [
+   "tp"
+  ],
+  "minimax/m3.1-flash": [
+   "tp"
+  ],
+  "minimax/m4": [
+   "tp"
+  ],
+  "moonshot-ai/kimi-k2.6": [
+   "tp"
+  ],
+  "moonshot-ai/kimi-k2.7-code": [
+   "tp"
+  ],
+  "moonshot-ai/kimi-k3": [
+   "tp"
+  ],
+  "moonshot-ai/kimi-k3.1-pro": [
+   "tp"
+  ],
+  "qwen/qwen-3.6-plus": [
+   "tp"
+  ],
+  "qwen/qwen-3.7-flash": [
+   "tp"
+  ],
+  "qwen/qwen-3.7-max": [
+   "tp"
+  ],
+  "qwen/qwen-3.7-plus": [
+   "tp"
+  ],
+  "qwen/qwen-3.8-27b": [
+   "tp"
+  ],
+  "qwen/qwen-3.8-flash": [
+   "tp"
+  ],
+  "qwen/qwen-3.8-max": [
+   "tp"
+  ],
+  "qwen/qwen4-35b-a3b": [
+   "tp"
+  ],
+  "stepfun/step-3.7-flash": [
+   "tp"
+  ],
+  "stepfun/step-5": [
+   "tp"
+  ],
+  "stepfun/step-5-preview": [
+   "tp"
+  ],
+  "teleai/xing4.1-preview": [
+   "tp"
+  ],
+  "tencent/hy4": [
+   "tp"
+  ],
+  "tencent/hy4-flash": [
+   "tp"
+  ],
+  "tencent/hy4-preview": [
+   "tp"
+  ],
+  "z-ai/glm-5": [
+   "tp"
+  ],
+  "z-ai/glm-5.1": [
+   "tp"
+  ],
+  "z-ai/glm-5.2": [
+   "tp"
+  ],
+  "z-ai/glm-5.3": [
+   "tp"
+  ],
+  "z-ai/glm-5.3-flashx": [
+   "tp"
+  ],
+  "z-ai/glm-5.4": [
+   "tp"
+  ],
+  "deepseek-flash": [
+   "ds"
+  ],
+  "deepseek-v4-pro": [
+   "ds",
+   "qwen"
+  ],
+  "minimax-m2.5": [
+   "qwen"
+  ],
+  "minimax/minimax-m2.1": [
+   "qwen"
+  ],
+  "minimax/minimax-m2.5": [
+   "qwen"
+  ],
+  "minimax/minimax-m2.7": [
+   "qwen"
+  ],
+  "minimax/minimax-m3": [
+   "qwen"
+  ],
+  "minimax/minimax-m3.1-flash": [
+   "qwen"
+  ],
+  "minimax/speech-02-hd": [
+   "qwen"
+  ],
+  "minimax/speech-02-turbo": [
+   "qwen"
+  ],
+  "minimax/speech-2.8-hd": [
+   "qwen"
+  ],
+  "minimax/speech-2.8-turbo": [
+   "qwen"
+  ],
+  "zhipu/glm-5": [
+   "qwen"
+  ],
+  "zhipu/glm-5.1": [
+   "qwen"
+  ],
+  "zhipu/glm-5.2": [
+   "qwen"
+  ],
+  "zhipu/glm-5.3": [
+   "qwen"
+  ],
+  "zhipu/glm-5.3-flash": [
+   "qwen"
+  ],
+  "zhipu/glm-5.3-flashx": [
+   "qwen"
+  ],
+  "zhipu/glm-5.4": [
+   "qwen"
+  ],
+  "deepseek-r1-distill-qwen-1.5b": [
+   "qwen"
+  ],
+  "deepseek-v4-flash-0731": [
+   "qwen"
+  ],
+  "deepseek-v4-pro-0813": [
+   "qwen"
+  ],
+  "deepseek-v4.1-flash": [
+   "qwen"
+  ],
+  "deepseek-v4.1-flash-1017": [
+   "qwen"
+  ],
+  "deepseek-v4.1-flash-1214": [
+   "qwen"
+  ],
+  "glm-5": [
+   "qwen"
+  ],
+  "glm-5.1": [
+   "qwen"
+  ],
+  "glm-5.2": [
+   "qwen"
+  ],
+  "glm-5.2-fast-preview": [
+   "qwen"
+  ],
+  "glm-5.3": [
+   "qwen"
+  ],
+  "glm-5.3-prime": [
+   "qwen"
+  ],
+  "glm-5.4": [
+   "qwen"
+  ],
+  "gui-plus": [
+   "qwen"
+  ],
+  "gui-plus-2026-02-26": [
+   "qwen"
+  ],
+  "kimi-k2.5": [
+   "qwen"
+  ],
+  "kimi-k2.6": [
+   "qwen"
+  ],
+  "kimi-k2.7-code": [
+   "qwen"
+  ],
+  "kimi-k3": [
+   "qwen"
+  ],
+  "kimi-k3.1-pro": [
+   "qwen"
+  ],
+  "kimi/kimi-k2.6": [
+   "qwen"
+  ],
+  "kimi/kimi-k2.7-code": [
+   "qwen"
+  ],
+  "kimi/kimi-k2.7-code-highspeed": [
+   "qwen"
+  ],
+  "kimi/kimi-k2.8-preview": [
+   "qwen"
+  ],
+  "kimi/kimi-k3": [
+   "qwen"
+  ],
+  "kimi/kimi-k3.1-pro": [
+   "qwen"
+  ],
+  "kimi/kimi-k3.1-pro-highspeed": [
+   "qwen"
+  ],
+  "qwen-audio-3.0-realtime-flash": [
+   "qwen"
+  ],
+  "qwen-audio-3.0-realtime-plus": [
+   "qwen"
+  ],
+  "qwen-audio-3.1-realtime-flash": [
+   "qwen"
+  ],
+  "qwen-deep-research-2025-12-15": [
+   "qwen"
+  ],
+  "qwen-deep-search-planning": [
+   "qwen"
+  ],
+  "qwen-doc-turbo": [
+   "qwen"
+  ],
+  "qwen-flash": [
+   "qwen"
+  ],
+  "qwen-flash-2025-07-28": [
+   "qwen"
+  ],
+  "qwen-flash-character": [
+   "qwen"
+  ],
+  "qwen-flash-character-2026-02-26": [
+   "qwen"
+  ],
+  "qwen-long": [
+   "qwen"
+  ],
+  "qwen-max": [
+   "qwen"
+  ],
+  "qwen-max-longcontext": [
+   "qwen"
+  ],
+  "qwen-mt-flash": [
+   "qwen"
+  ],
+  "qwen-mt-lite": [
+   "qwen"
+  ],
+  "qwen-mt-plus": [
+   "qwen"
+  ],
+  "qwen-plus": [
+   "qwen"
+  ],
+  "qwen-plus-2025-01-25": [
+   "qwen"
+  ],
+  "qwen-plus-2025-04-28": [
+   "qwen"
+  ],
+  "qwen-plus-2025-07-14": [
+   "qwen"
+  ],
+  "qwen-plus-2025-11-05": [
+   "qwen"
+  ],
+  "qwen-plus-2025-12-01": [
+   "qwen"
+  ],
+  "qwen-plus-character": [
+   "qwen"
+  ],
+  "qwen-plus-latest": [
+   "qwen"
+  ],
+  "qwen-vl-ocr": [
+   "qwen"
+  ],
+  "qwen-vl-ocr-2025-11-20": [
+   "qwen"
+  ],
+  "qwen3-asr-flash-realtime": [
+   "qwen"
+  ],
+  "qwen3-coder-flash": [
+   "qwen"
+  ],
+  "qwen3-coder-flash-2025-07-28": [
+   "qwen"
+  ],
+  "qwen3-omni-flash": [
+   "qwen"
+  ],
+  "qwen3-omni-flash-realtime-2025-09-15": [
+   "qwen"
+  ],
+  "qwen3-s2s-flash-realtime-2025-09-22": [
+   "qwen"
+  ],
+  "qwen3-vl-plus": [
+   "qwen"
+  ],
+  "qwen3.5-122b-a10b": [
+   "qwen"
+  ],
+  "qwen3.5-27b": [
+   "qwen"
+  ],
+  "qwen3.5-35b-a3b": [
+   "qwen"
+  ],
+  "qwen3.5-397b-a17b": [
+   "qwen"
+  ],
+  "qwen3.5-flash": [
+   "qwen"
+  ],
+  "qwen3.5-flash-2026-02-23": [
+   "qwen"
+  ],
+  "qwen3.5-livetranslate-flash-realtime": [
+   "qwen"
+  ],
+  "qwen3.5-livetranslate-flash-realtime-2026-05-19": [
+   "qwen"
+  ],
+  "qwen3.5-ocr": [
+   "qwen"
+  ],
+  "qwen3.5-omni-flash": [
+   "qwen"
+  ],
+  "qwen3.5-omni-flash-2026-03-15": [
+   "qwen"
+  ],
+  "qwen3.5-omni-flash-realtime": [
+   "qwen"
+  ],
+  "qwen3.5-omni-flash-realtime-2026-03-15": [
+   "qwen"
+  ],
+  "qwen3.5-omni-plus": [
+   "qwen"
+  ],
+  "qwen3.5-omni-plus-2026-03-15": [
+   "qwen"
+  ],
+  "qwen3.5-omni-plus-realtime": [
+   "qwen"
+  ],
+  "qwen3.5-omni-plus-realtime-2026-03-15": [
+   "qwen"
+  ],
+  "qwen3.5-plus-2026-02-15": [
+   "qwen"
+  ],
+  "qwen3.5-plus-2026-04-20": [
+   "qwen"
+  ],
+  "qwen3.6-27b": [
+   "qwen"
+  ],
+  "qwen3.6-35b-a3b": [
+   "qwen"
+  ],
+  "qwen3.6-flash": [
+   "qwen"
+  ],
+  "qwen3.6-flash-2026-04-16": [
+   "qwen"
+  ],
+  "qwen3.6-plus": [
+   "qwen"
+  ],
+  "qwen3.6-plus-2026-04-02": [
+   "qwen"
+  ],
+  "qwen3.7-flash": [
+   "qwen"
+  ],
+  "qwen3.7-flash-2026-07-15": [
+   "qwen"
+  ],
+  "qwen3.7-max": [
+   "qwen"
+  ],
+  "qwen3.7-max-2026-05-17": [
+   "qwen"
+  ],
+  "qwen3.7-max-2026-05-20": [
+   "qwen"
+  ],
+  "qwen3.7-max-2026-06-08": [
+   "qwen"
+  ],
+  "qwen3.7-max-preview": [
+   "qwen"
+  ],
+  "qwen3.7-plus": [
+   "qwen"
+  ],
+  "qwen3.7-plus-2026-05-26": [
+   "qwen"
+  ],
+  "qwen3.8-2.4t-a95b": [
+   "qwen"
+  ],
+  "qwen3.8-27b": [
+   "qwen"
+  ],
+  "qwen3.8-flash": [
+   "qwen"
+  ],
+  "qwen3.8-max": [
+   "qwen"
+  ],
+  "qwen3.8-max-0902": [
+   "qwen"
+  ],
+  "qwen3.8-omni-flash-realtime": [
+   "qwen"
+  ],
+  "qwen4-35b-a3b": [
+   "qwen"
+  ],
+  "qwen4-max": [
+   "qwen"
+  ],
+  "siliconflow/deepseek-r1-0528": [
+   "qwen"
+  ],
+  "siliconflow/deepseek-v3-0324": [
+   "qwen"
+  ],
+  "tongyi-intent-detect-v3": [
+   "qwen"
+  ],
+  "tongyi-xiaomi-analysis-flash": [
+   "qwen"
+  ],
+  "tongyi-xiaomi-analysis-pro": [
+   "qwen"
+  ],
+  "vanchin/deepseek-r1": [
+   "qwen"
+  ],
+  "vanchin/deepseek-v3": [
+   "qwen"
+  ],
+  "vanchin/deepseek-v4-pro": [
+   "qwen"
+  ],
+  "vanchin/deepseek-v4-pro-0813": [
+   "qwen"
+  ],
+  "vanchin/deepseek-v4.1-flash": [
+   "qwen"
+  ],
+  "vanchin/deepseek-v4.1-flash-1017": [
+   "qwen"
+  ],
+  "xiaomi/mimo-v2.6-pro-ultraspeed": [
+   "qwen"
+  ]
+ }
+}

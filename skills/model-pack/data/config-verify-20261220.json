@@ -1,0 +1,131 @@
+{
+ "generated": "2026-12-20T15:46:25",
+ "results": [
+  {
+   "state": "ok",
+   "ms": 2149,
+   "detail": "recursive/flint-v1.1:free [content空·200仍算可调]",
+   "seg": "L0 免费",
+   "base": "https://api.commandcode.ai/inference/v1",
+   "env": "HERMES_PROVIDER_COMMANDCODE_API_KEY",
+   "id": "recursive/flint-v1.1:free"
+  },
+  {
+   "state": "ok",
+   "ms": 3271,
+   "detail": "deepseek/deepseek-v4.1-flash",
+   "seg": "L1 主力",
+   "base": "https://api.commandcode.ai/inference/v1",
+   "env": "HERMES_PROVIDER_COMMANDCODE_API_KEY",
+   "id": "deepseek/deepseek-v4.1-flash"
+  },
+  {
+   "state": "ok",
+   "ms": 2971,
+   "detail": "z-ai/glm-5.3-flash",
+   "seg": "L1w 写作",
+   "base": "https://api.commandcode.ai/inference/v1",
+   "env": "HERMES_PROVIDER_COMMANDCODE_API_KEY",
+   "id": "z-ai/glm-5.3-flash"
+  },
+  {
+   "state": "ok",
+   "ms": 3768,
+   "detail": "zai-org/GLM-5.4",
+   "seg": "L2 强判读",
+   "base": "https://api.commandcode.ai/inference/v1",
+   "env": "HERMES_PROVIDER_COMMANDCODE_API_KEY",
+   "id": "zai-org/GLM-5.4"
+  },
+  {
+   "state": "ok",
+   "ms": 4004,
+   "detail": "minimax/minimax-m4",
+   "seg": "L2 强判读",
+   "base": "https://api.commandcode.ai/inference/v1",
+   "env": "HERMES_PROVIDER_COMMANDCODE_API_KEY",
+   "id": "minimax/minimax-m4"
+  },
+  {
+   "state": "ok",
+   "ms": 7985,
+   "detail": "google/gemini-4-carbon [content空·200仍算可调]",
+   "seg": "L3 定生死",
+   "base": "https://api.commandcode.ai/inference/v1",
+   "env": "HERMES_PROVIDER_COMMANDCODE_API_KEY",
+   "id": "google/gemini-4-carbon"
+  },
+  {
+   "state": "ok",
+   "ms": 1141,
+   "detail": "qwen3.8-flash",
+   "seg": "千问MaaS",
+   "base": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+   "env": "HERMES_PROVIDER_QIANWEN_API_KEY",
+   "id": "qwen3.8-flash"
+  },
+  {
+   "state": "ok",
+   "ms": 356,
+   "detail": "qwen-mt-flash",
+   "seg": "千问MaaS",
+   "base": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+   "env": "HERMES_PROVIDER_QIANWEN_API_KEY",
+   "id": "qwen-mt-flash"
+  },
+  {
+   "state": "ok",
+   "ms": 1078,
+   "detail": "deepseek/deepseek-v4.1-flash-1214",
+   "seg": "TP 主力",
+   "base": "https://api.tokenplus.cn/v1",
+   "env": "HERMES_PROVIDER_TOKENPLUS_API_KEY",
+   "id": "deepseek/deepseek-v4.1-flash-1214"
+  },
+  {
+   "state": "ok",
+   "ms": 863,
+   "detail": "deepseek/deepseek-v4.1-flash",
+   "seg": "TP 主力",
+   "base": "https://api.tokenplus.cn/v1",
+   "env": "HERMES_PROVIDER_TOKENPLUS_API_KEY",
+   "id": "deepseek/deepseek-v4.1-flash"
+  },
+  {
+   "state": "ok",
+   "ms": 801,
+   "detail": "qwen/qwen-3.8-flash",
+   "seg": "TP 主力",
+   "base": "https://api.tokenplus.cn/v1",
+   "env": "HERMES_PROVIDER_TOKENPLUS_API_KEY",
+   "id": "qwen/qwen-3.8-flash"
+  },
+  {
+   "state": "ok",
+   "ms": 349,
+   "detail": "deepseek-flash",
+   "seg": "DS 官方",
+   "base": "https://api.deepseek.com/v1",
+   "env": "HERMES_PROVIDER_DEEPSEEK_API_KEY",
+   "id": "deepseek-flash"
+  },
+  {
+   "state": "ok",
+   "ms": 440,
+   "detail": "deepseek-flash",
+   "seg": "DS",
+   "base": "https://api.deepseek.com/v1",
+   "env": "HERMES_PROVIDER_DEEPSEEK_API_KEY",
+   "id": "deepseek-flash"
+  },
+  {
+   "state": "ok",
+   "ms": 571,
+   "detail": "deepseek/deepseek-v4.1-flash-1214",
+   "seg": "TP",
+   "base": "https://api.tokenplus.cn/v1",
+   "env": "HERMES_PROVIDER_TOKENPLUS_API_KEY",
+   "id": "deepseek/deepseek-v4.1-flash-1214"
+  }
+ ]
+}

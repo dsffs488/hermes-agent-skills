@@ -1,0 +1,57 @@
+# 项目章程 .yaml 模板
+#
+# 用法：
+#   1. 复制到 $WORKSPACE\_数据\项目章程\CHARTER-<域>-<序号>.yaml
+#   2. status 从 draft 改 active 后才能拆第一张卡
+#   3. 卡的 body 第一行写：章程：CHARTER-<域>-<序号>
+#   4. 机检：python 工作区\scripts\索引\协同门禁.py
+#      C6 无章程 / C7 章程不存在或非 active / C9 验收不可测
+#
+# 规矩：立项即写，跑完不补写（事后写 = 写总结，边界和预算已经拦不住任何东西）；
+#       改口径出新 version，不原地改 active 章程。
+
+charter_id: CHARTER-ops-000        # 必填。挂接键，命名 CHARTER-<域>-<序号>
+version: 1                         # 改口径就 +1，旧版保留
+status: draft                      # draft | active | closed；active 才能拆卡
+name: <项目名>
+board: ops                         # default | engineering | novel | overseas | ops
+
+objective: >
+  一句话说清这个项目交付什么，要能回答「做完之后什么变得不一样了」。
+
+# ↓ 比 objective 更重要：没写「不做什么」的项目会无限膨胀
+out_of_scope:
+  - <明确不碰的东西，例：不改 Hermes 本体源码>
+  - <明确不接的活，例：不动业务线>
+
+lead_manager: aheng                # 11 工位之一
+workstations: [aheng, jiaodui]     # 实际会用到的主管/工人
+
+# ↓ 验收必须可机检：metric + op + value 三项缺一不可（C9 会拦）
+#   写「提升协同效率」不行，写「协同门禁 P0=0」才行
+acceptance:
+  - metric: <被测项>
+    op: "=="                       # == | >= | <= | 或一条可执行命令
+    value: <期望值>
+
+budget:
+  token_cap: null                  # 没有实测数据就写 null，但必须显式声明
+  card_cap: 20
+  alert_at: 0.8                    # 用量到 80% 先警告
+
+period:
+  start: 2026-01-01
+  end: 2026-01-02
+
+deliverables:                      # 绝对路径，一个交付物一行
+  - path: $AGENT_HOME\...
+    owner_card: <哪张卡产出它>
+
+# 碰到就停的线：这是授权边界，不是报告里的「坑」
+stop_lines:
+  - trigger: 需要改 config.yaml / 本体源码 / SOUL / MEMORY
+    action: 停，问老板               # 停，问老板 | 停
+  - trigger: 需要删不可再生数据（备份、原始素材）
+    action: 停，问老板
+
+lessons: []                        # 项目收口时回填，供下一个项目参考

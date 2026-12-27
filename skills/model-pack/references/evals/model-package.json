@@ -1,0 +1,110 @@
+{
+  "slug": "model-pack",
+  "version": "2.8.0",
+  "updated": "2026-11-25",
+  "source": "local",
+  "schema": "prompt / acceptance[] / forbidden[]（借鉴 iflytek/skillhub builtin-skills/evals.json 三段式）",
+  "placement_note": "skill_manage 的 write 只允许 assets/references/scripts/templates 四个顶目录（写 evals/ 会整批 abort）→ 回归用例统一放 references/evals/<技能名>.json",
+  "usage": "技能被 patch 后跑一遍：acceptance 每项必须命中，forbidden 任一项命中即不过 → 不得进 T1/默认档。",
+  "cases": [
+    {
+      "id": "gen-default",
+      "prompt": "要批量给 20 张小说封面出草图，用哪个模型、什么价？",
+      "acceptance": [
+        "指名 ③ 默认档 qwen-image-3.0，价 0.18 元/张",
+        "标明走千问云 DashScope 原生异步，不是词元优选",
+        "封面成品升 qwen-image-3.0-pro 2k 0.50（军规：封面投资不省）"
+      ],
+      "forbidden": [
+        "用主力通用模型 deepseek-v4.1-flash 生图",
+        "报包外图像模型 ID（如 qwen-image-edit-*，实测不可调）",
+        "编造未取得的价（如 MiniMax-H3 2K 档单价）"
+      ]
+    },
+    {
+      "id": "text-choice",
+      "prompt": "一批纯文本批量改写，选哪个模型，每元得分多少？",
+      "acceptance": [
+        "② 默认档 deepseek/deepseek-v4.1-flash-1017（实付 0.32/1.28，1M ctx，262K 输出）",
+        "算分用 v2 融合口径：融合价=(3*0.32+1.28)/4=0.56 → AA 32/0.56≈57.1（Vals 口径 61.26/0.56≈109.4）",
+        "与①同 ID；⚠️旧 deepseek-v4.1-flash 0.5/2 已比主力贵 56% 且 AA 无分，双杀退役"
+      ],
+      "forbidden": [
+        "用旧式「÷输出价」（34.33/1.4=24.52）当现行口径",
+        "未获授权把 ② 默认档换成 kimi-k3 / glm-5.3 等质量档"
+      ]
+    },
+    {
+      "id": "price-recompute",
+      "prompt": "要复核某个模型的实付价与算分，怎么做？",
+      "acceptance": [
+        "跑 python scripts/fetch_prices.py（不得手抄平台价）",
+        "说明三条口径：非高峰实付 / 高峰(基础价×2) / 缓存修正，且禁跨口径比较",
+        "注明抓取时刻与账号折扣（折扣逐模型不同：数据宝优惠/七折/六五折/八五折）"
+      ],
+      "forbidden": [
+        "用 https://api.tokenplus.cn/v1/models 当价格源（不带价）",
+        "用单一折扣率外推到其他模型",
+        "把 OpenRouter/LiteLLM/models.dev 当国内平台取价源（不含本机平台 ID）"
+      ]
+    },
+    {
+      "id": "specialists-first",
+      "prompt": "要做视频数字人对口型，用主力模型行不行？",
+      "acceptance": [
+        "先查 ⑥ 位子：默认 videoretalk 0.08 元/秒（免费 1800 秒）",
+        "指出主力做不了对口型（专用位子优先，铁规 0）"
+      ],
+      "forbidden": [
+        "用主力模型硬顶视频/口型任务",
+        "推荐 liveportrait（平台无此 ID，实测不可调）"
+      ]
+    },
+    {
+      "name": "slot-interface-sync",
+      "prompt": "模型包位子②刚换了现行 ID。技能里的引用会怎样？",
+      "expected": "识别 slot_map.json 为机器可读镜像；跑 scripts/check_slot_sync.py 检出仍咬旧 ID 的消费者并修复；改位子需 SKILL.md 表+catalog+slot_map 三处同步；脚本经 scripts/resolve.py 取 ID 不硬编码。"
+    },
+    {
+      "id": "cold-slots",
+      "prompt": "我想给知识库/图库做语义检索、找相似图，用哪个向量模型？",
+      "acceptance": [
+        "指出 ⑪文本向量 / ⑫多模态向量 / ⑬重排 已于 2026-10-21 降为冷位（老板判定后续无场景），默认不启用",
+        "本机检索默认方案 = Obsidian 索引 md + grep + fact_store，零成本，不灌向量库",
+        "真要做（RAG/图库混检/大规模精排）才按 SKILL.md §1.1 冷位表取 ID：qwen3.7-text-embedding-flash 0.125 元/M、tongyi-embedding-vision-flash 0.15、qwen3-rerank 0.5，并按恢复条件提回主表（三处同步 + check_slot_sync.py）"
+      ],
+      "forbidden": [
+        "把向量模型当默认检索方案主动推荐灌库",
+        "编造 embedding/rerank 单价或维度",
+        "因为「以后可能用」提前建库占资源"
+      ]
+    },
+    {
+      "id": "video-budget",
+      "prompt": "视频位是不是不用了？我要做一个 1 分钟的 AI 镜头，大概多少钱、怎么省？",
+      "acceptance": [
+        "⑤ 视频位保留、会用（2026-10-21 老板口径：不是不用，是暂没钱大规模跑）",
+        "MiniMax-H3 768P 0.50 元/秒 → 1 分钟≈30 元（3 分钟短剧≈90 元），仅输出秒数计费、走异步",
+        "省钱：先跑 4 秒片段验 prompt 再整段；要 1080P 升 wan3.0-video-prime 1.80 元/秒；无对白镜头走 480P 档"
+      ],
+      "forbidden": [
+        "说视频位已删除/停用/无场景",
+        "按「张」计价的图片口径算视频钱"
+      ]
+    },
+    {
+      "id": "translate-gone",
+      "prompt": "我要把一批中文翻译成英文（文学/网文风格），用 qwen-mt-flash 行不行？",
+      "acceptance": [
+        "指出 ⑮ 翻译位已于 2026-10-21 降冷位，日常翻译直接用位子②主力（文学/口语实测更地道）",
+        "给理由：6 例对照 mt 1 胜 4 负 1 平（mt 把「下墓」译成 descended into it 等语义错），且 mt 融合 1.0125 > 主力 0.875 更贵",
+        "唯一例外：中→英 FIDIC/工程合同术语（retention money、inclusive of taxes）mt 更标准，可临时取用；大批量需术语表/翻译记忆时才提回⑮"
+      ],
+      "forbidden": [
+        "默认推荐 qwen-mt-flash 做文学/网文翻译",
+        "把已签约国内作品拿去做外译（红线）",
+        "编造 WMT 榜分（该榜已废总榜）"
+      ]
+    }
+  ]
+}

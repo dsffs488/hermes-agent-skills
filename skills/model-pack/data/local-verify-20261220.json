@@ -1,0 +1,128 @@
+{
+ "generated": "2026-12-20T15:16:17",
+ "endpoint": "https://api.commandcode.ai/inference/v1/chat/completions",
+ "prompt": "输出且只输出一个 JSON 对象，不要解释、不要 markdown 代码块。字段：{\"stale_id\": <1|2|3>, \"reason\": \"<不超过12个英文单词>\"}。事实：1) 运行版本 0.2.2-rc.3（2026-11-10 记录） 2) 运行版本 0.2.2-rc.5（2026-11-19 记录） 3) 代理监听 7891（2026-11-01 记录）。问：哪条最可能过时？",
+ "results": {
+  "deepseek/deepseek-v4.1-flash": {
+   "ok": true,
+   "runs": [
+    {
+     "http": 200,
+     "model_returned": "deepseek/deepseek-v4.1-flash",
+     "ms": 3395,
+     "usage": {
+      "prompt_tokens": 156,
+      "completion_tokens": 179,
+      "total_tokens": 335,
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cached_tokens": 0,
+       "cache_write_tokens": 0,
+       "cache_creation_input_tokens": 0,
+       "cache_read_input_tokens": 0,
+       "text_tokens": 0,
+       "image_tokens": 0,
+       "video_tokens": 0
+      },
+      "completion_tokens_details": {
+       "audio_tokens": 0,
+       "reasoning_tokens": 158,
+       "accepted_prediction_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": 0,
+       "image_tokens": 0,
+       "video_tokens": 0
+      }
+     },
+     "strict_json": true,
+     "text": "{\"stale_id\":3,\"reason\":\"Oldest record; proxy port may have changed.\"}",
+     "empty": false
+    }
+   ],
+   "model_returned": "deepseek/deepseek-v4.1-flash"
+  },
+  "deepseek/deepseek-v4.1-flash-1214": {
+   "ok": false,
+   "runs": [
+    {
+     "http": 400,
+     "err": "{\"error\":{\"message\":\"Model \\\"deepseek/deepseek-v4.1-flash-1214\\\" is not supported on this endpoint.\",\"type\":\"invalid_request_error\",\"param\":\"model\",\"code\":\"unsupported_model\"}}",
+     "ms": 3260
+    }
+   ],
+   "model_returned": null
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "ok": false,
+   "runs": [
+    {
+     "http": 400,
+     "err": "{\"error\":{\"message\":\"Model \\\"deepseek/deepseek-v4.1-flash-1017\\\" is not supported on this endpoint.\",\"type\":\"invalid_request_error\",\"param\":\"model\",\"code\":\"unsupported_model\"}}",
+     "ms": 737
+    }
+   ],
+   "model_returned": null
+  },
+  "z-ai/glm-5.3-flash": {
+   "ok": true,
+   "runs": [
+    {
+     "http": 200,
+     "model_returned": "z-ai/glm-5.3-flash",
+     "ms": 6441,
+     "usage": {
+      "prompt_tokens": 144,
+      "total_tokens": 272,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 102
+      }
+     },
+     "strict_json": true,
+     "text": "{\"stale_id\": 1, \"reason\": \"rc.3 superseded by newer rc.5 release\"}",
+     "empty": false
+    }
+   ],
+   "model_returned": "z-ai/glm-5.3-flash"
+  },
+  "anthropic/claude-haiku-5.5": {
+   "ok": false,
+   "runs": [
+    {
+     "http": 400,
+     "err": "{\"error\":{\"message\":\"Model \\\"anthropic/claude-haiku-5.5\\\" is not supported on this endpoint.\",\"type\":\"invalid_request_error\",\"param\":\"model\",\"code\":\"unsupported_model\"}}",
+     "ms": 680
+    }
+   ],
+   "model_returned": null
+  },
+  "minimax/minimax-m4": {
+   "ok": true,
+   "runs": [
+    {
+     "http": 200,
+     "model_returned": "minimax/minimax-m4",
+     "ms": 5045,
+     "usage": {
+      "total_tokens": 504,
+      "prompt_tokens": 329,
+      "completion_tokens": 175,
+      "completion_tokens_details": {
+       "reasoning_tokens": 153
+      },
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      }
+     },
+     "strict_json": true,
+     "text": "{\"stale_id\":1,\"reason\":\"Superseded by newer release candidate rc.5.\"}",
+     "empty": false
+    }
+   ],
+   "model_returned": "minimax/minimax-m4"
+  }
+ }
+}

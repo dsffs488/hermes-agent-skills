@@ -1,0 +1,1918 @@
+{
+ "generated": "2026-12-27",
+ "method": "per-benchmark norm = raw / benchmark_max * 100；按维度加权，不跨维度混分（L1 §17 文本/视觉/代码不并分）",
+ "weights": {
+  "text": {
+   "arena": 0.5,
+   "aa": 0.3,
+   "lb": 0.2
+  },
+  "writing": {
+   "arena_writing": 1.0
+  },
+  "vision": {
+   "arena_vision": 1.0
+  },
+  "coding": {
+   "arena_coding": 0.5,
+   "lb_coding": 0.3,
+   "arena_webdev": 0.2
+  }
+ },
+ "dispute_gap": 20,
+ "ceilings": {
+  "arena_text": 1547.5,
+  "arena_writing": 1560.7,
+  "arena_chinese": 1608.7,
+  "arena_coding": 1569.1,
+  "arena_hard": 1569.3,
+  "arena_instruction": 1549.5,
+  "arena_webdev": 1938.4,
+  "arena_vision": 1379.8,
+  "aa": 62.0,
+  "lb": 85.7,
+  "lb_coding": 88.6,
+  "lb_agentic": 82.9,
+  "lb_reasoning": 92.2
+ },
+ "sources": {
+  "lmarena": {
+   "dataset": "huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+   "files": "text/latest.parquet (436 overall, 2026-12-27), webdev/latest.parquet (177 overall, 2026-12-27), vision/latest.parquet (180 overall, 2026-12-27)",
+   "as_of": "2026-12-27",
+   "kind": "人类盲投（唯一在役人工盲测榜）",
+   "vision_single_source_reason": "AA MMMU-Pro 抓不到模型级分数（RSC score 仅厂商汇总行/无 table/svg text=0），故 vision 只有 LMArena 一家 → 只排序、不定档"
+  },
+  "aa": {
+   "url": "artificialanalysis.ai/leaderboards/models",
+   "as_of": "2026-12-20",
+   "n": 42,
+   "kind": "自动化评测（AA 自建题库）"
+  },
+  "lb": {
+   "url": "livebench.ai release 2026-12-16",
+   "n": 34,
+   "kind": "自动化评测（LiveBench 2.0）"
+  }
+ },
+ "multi_site": {
+  "note": "口径（老板 2026-12-27）：质量定档只认外部多站；真人盲测权重最高，独立机构综合次之，自动化客观基准再次，聚合站仅作交叉核查；先看站点风评（有无方法说明/误差带/独立机构标注）。本机探针只判可调性与格式服从，不得用于质量定档。",
+  "weight_order": [
+   "LMArena 真人盲投(文本 0.5)",
+   "Artificial Analysis 独立机构(0.3)",
+   "LiveBench 自动化(0.2)"
+  ],
+  "sites_20261227": {
+   "superindex.app": {
+    "kind": "聚合站(多榜加权 SI Score)",
+    "Kimi K3.2 Flash": 70.0,
+    "MiniMax-M4": 71.3
+   },
+   "benchleader.com": {
+    "kind": "聚合站(78 基准, 带误差带)",
+    "Kimi K3.2 Flash": 64.9,
+    "MiniMax-M4": 66.3,
+    "margin": "±5.8 → 误差带内持平",
+    "DeepSeek-1214": 64.6,
+    "DeepSeek-1017": 63.2,
+    "ds_margin": "±5.3"
+   },
+   "llmbenchmark.ai": {
+    "kind": "聚合站",
+    "DeepSeek-V4.1-Flash-1214 AA Index": 40.0
+   },
+   "evalrank.syndai.ai": {
+    "kind": "聚合站(子榜名次)",
+    "MiniMax-M4 webdev_react": 1767
+   }
+  },
+  "crawl_note": "原始 HTML 与抽取结果见 工作区/_tmp/榜抓取-20261227/ 与 工作区/_tmp/抽榜2结果.txt"
+ },
+ "models": {
+  "deepseek/deepseek-v4.1-flash-1214": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "benches": {
+    "lb": {
+     "raw": 67.6,
+     "norm": 78.9,
+     "coding": 64.1,
+     "agentic": 38.8,
+     "reasoning": 89.1
+    }
+   },
+   "dim": {
+    "text": 78.9,
+    "writing": null,
+    "coding": 72.3,
+    "agentic": 46.8,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [
+     "livebench"
+    ],
+    "writing": [],
+    "coding": [
+     "livebench"
+    ],
+    "vision": [],
+    "agentic": [
+     "livebench"
+    ],
+    "chinese": []
+   },
+   "n_orgs_text": 1,
+   "qual": 78.9,
+   "qual_provisional": 78.9,
+   "disputed": {}
+  },
+  "deepseek/deepseek-v4.1-flash": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "qwen/qwen-3.7-flash": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "tencent/hy4-flash": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "z-ai/glm-5.3-flash": {
+   "benches": {
+    "arena_text": {
+     "raw": 1470.4171384156023,
+     "rank": 36,
+     "n": 436,
+     "votes": 79285,
+     "norm": 95.0
+    },
+    "arena_writing": {
+     "raw": 1441.9726562686978,
+     "rank": 51,
+     "n": 433,
+     "votes": 17458,
+     "norm": 92.4
+    },
+    "arena_chinese": {
+     "raw": 1530.785856949711,
+     "rank": 24,
+     "n": 407,
+     "votes": 5643,
+     "norm": 95.2
+    },
+    "arena_coding": {
+     "raw": 1510.0902655759694,
+     "rank": 19,
+     "n": 430,
+     "votes": 17918,
+     "norm": 96.2
+    },
+    "arena_webdev": {
+     "raw": 1612.314847954061,
+     "rank": 52,
+     "n": 177,
+     "votes": 27635,
+     "norm": 83.2
+    },
+    "arena_hard": {
+     "raw": 1488.9573316118601,
+     "rank": 26,
+     "n": 436,
+     "votes": 49837,
+     "norm": 94.9
+    },
+    "arena_vision": {
+     "raw": 1296.9605843451955,
+     "rank": 26,
+     "n": 180,
+     "votes": 55931,
+     "norm": 94.0
+    },
+    "aa": {
+     "raw": 26.0,
+     "norm": 41.9
+    },
+    "lb": {
+     "raw": 59.4,
+     "norm": 69.3,
+     "coding": 63.4,
+     "agentic": 20.7,
+     "reasoning": 77.6
+    }
+   },
+   "dim": {
+    "text": 73.9,
+    "writing": 92.4,
+    "coding": 86.2,
+    "agentic": 25.0,
+    "chinese": 95.2,
+    "vision": 94.0
+   },
+   "dim_orgs": {
+    "text": [
+     "aa",
+     "livebench",
+     "lmarena"
+    ],
+    "writing": [
+     "lmarena"
+    ],
+    "coding": [
+     "livebench",
+     "lmarena"
+    ],
+    "vision": [
+     "lmarena"
+    ],
+    "agentic": [
+     "livebench"
+    ],
+    "chinese": [
+     "lmarena"
+    ]
+   },
+   "n_orgs_text": 3,
+   "qual": 73.9,
+   "qual_provisional": null,
+   "disputed": {
+    "text": {
+     "values": [
+      95.0,
+      41.9,
+      69.3
+     ],
+     "gap": 53.1
+    },
+    "coding": {
+     "values": [
+      96.2,
+      83.2,
+      71.6
+     ],
+     "gap": 24.6
+    }
+   }
+  },
+  "deepseek/deepseek-v4-flash-0731": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "teleai/xing4.1-preview": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "hy4.1-flash": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "minimax/m4": {
+   "benches": {
+    "arena_text": {
+     "raw": 1440.3229661568175,
+     "rank": 87,
+     "n": 436,
+     "votes": 5232,
+     "norm": 93.1
+    },
+    "arena_writing": {
+     "raw": 1422.576710106278,
+     "rank": 76,
+     "n": 433,
+     "votes": 1207,
+     "norm": 91.1
+    },
+    "arena_chinese": {
+     "raw": 1534.9415985699573,
+     "rank": 19,
+     "n": 407,
+     "votes": 293,
+     "norm": 95.4
+    },
+    "arena_coding": {
+     "raw": 1474.8364457156474,
+     "rank": 70,
+     "n": 430,
+     "votes": 882,
+     "norm": 94.0
+    },
+    "arena_webdev": {
+     "raw": 1731.67595454217,
+     "rank": 17,
+     "n": 177,
+     "votes": 3070,
+     "norm": 89.3
+    },
+    "arena_hard": {
+     "raw": 1455.5571651469086,
+     "rank": 76,
+     "n": 436,
+     "votes": 3089,
+     "norm": 92.8
+    },
+    "arena_vision": {
+     "raw": 1266.0636829528548,
+     "rank": 55,
+     "n": 180,
+     "votes": 1939,
+     "norm": 91.8
+    },
+    "aa": {
+     "raw": 43.0,
+     "norm": 69.4
+    },
+    "lb": {
+     "raw": 69.9,
+     "norm": 81.6,
+     "coding": 60.2,
+     "agentic": 50.9,
+     "reasoning": 85.8
+    }
+   },
+   "dim": {
+    "text": 83.7,
+    "writing": 91.1,
+    "coding": 85.2,
+    "agentic": 61.4,
+    "chinese": 95.4,
+    "vision": 91.8
+   },
+   "dim_orgs": {
+    "text": [
+     "aa",
+     "livebench",
+     "lmarena"
+    ],
+    "writing": [
+     "lmarena"
+    ],
+    "coding": [
+     "livebench",
+     "lmarena"
+    ],
+    "vision": [
+     "lmarena"
+    ],
+    "agentic": [
+     "livebench"
+    ],
+    "chinese": [
+     "lmarena"
+    ]
+   },
+   "n_orgs_text": 3,
+   "qual": 83.7,
+   "qual_provisional": null,
+   "disputed": {
+    "text": {
+     "values": [
+      93.1,
+      69.4,
+      81.6
+     ],
+     "gap": 23.7
+    },
+    "coding": {
+     "values": [
+      94.0,
+      89.3,
+      67.9
+     ],
+     "gap": 26.1
+    }
+   }
+  },
+  "qwen/qwen-3.8-flash": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "qwen/qwen4-max": {
+   "benches": {
+    "aa": {
+     "raw": 39.0,
+     "norm": 62.9
+    },
+    "lb": {
+     "raw": 69.3,
+     "norm": 80.9,
+     "coding": 47.1,
+     "agentic": 46.6,
+     "reasoning": 92.2
+    }
+   },
+   "dim": {
+    "text": 70.1,
+    "writing": null,
+    "coding": 53.2,
+    "agentic": 56.2,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [
+     "aa",
+     "livebench"
+    ],
+    "writing": [],
+    "coding": [
+     "livebench"
+    ],
+    "vision": [],
+    "agentic": [
+     "livebench"
+    ],
+    "chinese": []
+   },
+   "n_orgs_text": 2,
+   "qual": 70.1,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "z-ai/glm-5.4": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "qwen/qwen4-35b-a3b": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "moonshot-ai/kimi-k3.1-pro": {
+   "benches": {
+    "arena_text": {
+     "raw": 1456.8104143531577,
+     "rank": 53,
+     "n": 436,
+     "votes": 15559,
+     "norm": 94.1
+    },
+    "arena_writing": {
+     "raw": 1442.5508248222977,
+     "rank": 50,
+     "n": 433,
+     "votes": 3437,
+     "norm": 92.4
+    },
+    "arena_chinese": {
+     "raw": 1506.10870157453,
+     "rank": 56,
+     "n": 407,
+     "votes": 1051,
+     "norm": 93.6
+    },
+    "arena_coding": {
+     "raw": 1491.1202891797009,
+     "rank": 43,
+     "n": 430,
+     "votes": 3149,
+     "norm": 95.0
+    },
+    "arena_webdev": {
+     "raw": 1681.5639331654734,
+     "rank": 26,
+     "n": 177,
+     "votes": 8149,
+     "norm": 86.8
+    },
+    "arena_hard": {
+     "raw": 1472.2437512430424,
+     "rank": 53,
+     "n": 436,
+     "votes": 9401,
+     "norm": 93.8
+    },
+    "aa": {
+     "raw": 43.0,
+     "norm": 69.4
+    },
+    "lb": {
+     "raw": 66.3,
+     "norm": 77.4,
+     "coding": 51.0,
+     "agentic": 38.7,
+     "reasoning": 91.1
+    }
+   },
+   "dim": {
+    "text": 83.3,
+    "writing": 92.4,
+    "coding": 82.1,
+    "agentic": 46.7,
+    "chinese": 93.6,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [
+     "aa",
+     "livebench",
+     "lmarena"
+    ],
+    "writing": [
+     "lmarena"
+    ],
+    "coding": [
+     "livebench",
+     "lmarena"
+    ],
+    "vision": [],
+    "agentic": [
+     "livebench"
+    ],
+    "chinese": [
+     "lmarena"
+    ]
+   },
+   "n_orgs_text": 3,
+   "qual": 83.3,
+   "qual_provisional": null,
+   "disputed": {
+    "text": {
+     "values": [
+      94.1,
+      69.4,
+      77.4
+     ],
+     "gap": 24.7
+    },
+    "coding": {
+     "values": [
+      95.0,
+      86.8,
+      57.6
+     ],
+     "gap": 37.4
+    }
+   }
+  },
+  "deepseek/deepseek-v4-flash": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "tencent/hy4": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "moonshot-ai/kimi-k3.2-flash": {
+   "benches": {
+    "arena_text": {
+     "raw": 1460.2838685617112,
+     "rank": 48,
+     "n": 436,
+     "votes": 2414,
+     "norm": 94.4
+    },
+    "arena_writing": {
+     "raw": 1443.8408019973217,
+     "rank": 47,
+     "n": 433,
+     "votes": 570,
+     "norm": 92.5
+    },
+    "arena_coding": {
+     "raw": 1490.7415984799175,
+     "rank": 44,
+     "n": 430,
+     "votes": 438,
+     "norm": 95.0
+    },
+    "arena_webdev": {
+     "raw": 1779.7868481728156,
+     "rank": 5,
+     "n": 177,
+     "votes": 1421,
+     "norm": 91.8
+    },
+    "arena_hard": {
+     "raw": 1475.415000785568,
+     "rank": 47,
+     "n": 436,
+     "votes": 1486,
+     "norm": 94.0
+    },
+    "arena_vision": {
+     "raw": 1287.7701947080075,
+     "rank": 37,
+     "n": 180,
+     "votes": 1573,
+     "norm": 93.3
+    },
+    "aa": {
+     "raw": 42.9,
+     "norm": 69.2
+    }
+   },
+   "dim": {
+    "text": 85.0,
+    "writing": 92.5,
+    "coding": 94.1,
+    "agentic": null,
+    "chinese": null,
+    "vision": 93.3
+   },
+   "dim_orgs": {
+    "text": [
+     "aa",
+     "lmarena"
+    ],
+    "writing": [
+     "lmarena"
+    ],
+    "coding": [
+     "lmarena"
+    ],
+    "vision": [
+     "lmarena"
+    ],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 2,
+   "qual": 85.0,
+   "qual_provisional": null,
+   "disputed": {
+    "text": {
+     "values": [
+      94.4,
+      69.2
+     ],
+     "gap": 25.2
+    }
+   }
+  },
+  "xiaomi/mimo-v2.6-flash": {
+   "benches": {
+    "arena_text": {
+     "raw": 1451.3282497098628,
+     "rank": 60,
+     "n": 436,
+     "votes": 54011,
+     "norm": 93.8
+    },
+    "arena_writing": {
+     "raw": 1397.4306836550677,
+     "rank": 116,
+     "n": 433,
+     "votes": 11696,
+     "norm": 89.5
+    },
+    "arena_chinese": {
+     "raw": 1507.4993242387152,
+     "rank": 52,
+     "n": 407,
+     "votes": 3714,
+     "norm": 93.7
+    },
+    "arena_coding": {
+     "raw": 1498.9766338848965,
+     "rank": 31,
+     "n": 430,
+     "votes": 11088,
+     "norm": 95.5
+    },
+    "arena_webdev": {
+     "raw": 1635.6849078781433,
+     "rank": 41,
+     "n": 177,
+     "votes": 11915,
+     "norm": 84.4
+    },
+    "arena_hard": {
+     "raw": 1470.4897177335656,
+     "rank": 55,
+     "n": 436,
+     "votes": 33188,
+     "norm": 93.7
+    },
+    "arena_vision": {
+     "raw": 1255.4915171295672,
+     "rank": 65,
+     "n": 180,
+     "votes": 19096,
+     "norm": 91.0
+    }
+   },
+   "dim": {
+    "text": 93.8,
+    "writing": 89.5,
+    "coding": 92.3,
+    "agentic": null,
+    "chinese": 93.7,
+    "vision": 91.0
+   },
+   "dim_orgs": {
+    "text": [
+     "lmarena"
+    ],
+    "writing": [
+     "lmarena"
+    ],
+    "coding": [
+     "lmarena"
+    ],
+    "vision": [
+     "lmarena"
+    ],
+    "agentic": [],
+    "chinese": [
+     "lmarena"
+    ]
+   },
+   "n_orgs_text": 1,
+   "qual": 93.8,
+   "qual_provisional": 93.8,
+   "disputed": {}
+  },
+  "deepseek/deepseek-v4-pro-0813": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "minimax/m3.1-flash": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "xiaomi/mimo-v2.6-pro": {
+   "benches": {
+    "arena_text": {
+     "raw": 1492.3803466174772,
+     "rank": 15,
+     "n": 436,
+     "votes": 4021,
+     "norm": 96.4
+    },
+    "arena_writing": {
+     "raw": 1470.714119154316,
+     "rank": 26,
+     "n": 433,
+     "votes": 802,
+     "norm": 94.2
+    },
+    "arena_chinese": {
+     "raw": 1526.2287048086907,
+     "rank": 30,
+     "n": 407,
+     "votes": 286,
+     "norm": 94.9
+    },
+    "arena_coding": {
+     "raw": 1534.0711917187398,
+     "rank": 7,
+     "n": 430,
+     "votes": 1074,
+     "norm": 97.8
+    },
+    "arena_webdev": {
+     "raw": 1624.635823553465,
+     "rank": 45,
+     "n": 177,
+     "votes": 13389,
+     "norm": 83.8
+    },
+    "arena_hard": {
+     "raw": 1510.9864185054255,
+     "rank": 14,
+     "n": 436,
+     "votes": 2596,
+     "norm": 96.3
+    },
+    "arena_vision": {
+     "raw": 1266.7381692271522,
+     "rank": 54,
+     "n": 180,
+     "votes": 1776,
+     "norm": 91.8
+    },
+    "aa": {
+     "raw": 27.0,
+     "norm": 43.5
+    },
+    "lb": {
+     "raw": 62.2,
+     "norm": 72.6,
+     "coding": 42.0,
+     "agentic": 36.4,
+     "reasoning": 79.6
+    }
+   },
+   "dim": {
+    "text": 75.8,
+    "writing": 94.2,
+    "coding": 79.9,
+    "agentic": 43.9,
+    "chinese": 94.9,
+    "vision": 91.8
+   },
+   "dim_orgs": {
+    "text": [
+     "aa",
+     "livebench",
+     "lmarena"
+    ],
+    "writing": [
+     "lmarena"
+    ],
+    "coding": [
+     "livebench",
+     "lmarena"
+    ],
+    "vision": [
+     "lmarena"
+    ],
+    "agentic": [
+     "livebench"
+    ],
+    "chinese": [
+     "lmarena"
+    ]
+   },
+   "n_orgs_text": 3,
+   "qual": 75.8,
+   "qual_provisional": null,
+   "disputed": {
+    "text": {
+     "values": [
+      96.4,
+      43.5,
+      72.6
+     ],
+     "gap": 52.9
+    },
+    "coding": {
+     "values": [
+      97.8,
+      83.8,
+      47.4
+     ],
+     "gap": 50.4
+    }
+   }
+  },
+  "deepseek/deepseek-v4-pro": {
+   "benches": {
+    "arena_text": {
+     "raw": 1451.6992784086792,
+     "rank": 58,
+     "n": 436,
+     "votes": 56349,
+     "norm": 93.8
+    },
+    "arena_writing": {
+     "raw": 1446.62212186019,
+     "rank": 44,
+     "n": 433,
+     "votes": 9461,
+     "norm": 92.7
+    },
+    "arena_chinese": {
+     "raw": 1481.2286301752488,
+     "rank": 81,
+     "n": 407,
+     "votes": 3270,
+     "norm": 92.1
+    },
+    "arena_coding": {
+     "raw": 1469.7621871593394,
+     "rank": 79,
+     "n": 430,
+     "votes": 16769,
+     "norm": 93.7
+    },
+    "arena_webdev": {
+     "raw": 1448.605251037167,
+     "rank": 105,
+     "n": 177,
+     "votes": 13675,
+     "norm": 74.7
+    },
+    "arena_hard": {
+     "raw": 1461.8578190042792,
+     "rank": 63,
+     "n": 436,
+     "votes": 37646,
+     "norm": 93.2
+    }
+   },
+   "dim": {
+    "text": 93.8,
+    "writing": 92.7,
+    "coding": 88.3,
+    "agentic": null,
+    "chinese": 92.1,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [
+     "lmarena"
+    ],
+    "writing": [
+     "lmarena"
+    ],
+    "coding": [
+     "lmarena"
+    ],
+    "vision": [],
+    "agentic": [],
+    "chinese": [
+     "lmarena"
+    ]
+   },
+   "n_orgs_text": 1,
+   "qual": 93.8,
+   "qual_provisional": 93.8,
+   "disputed": {}
+  },
+  "z-ai/glm-5.3-flashx": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "z-ai/glm-5.3": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "baidu/ernie-5.5-flash-preview": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "deepseek/deepseek-v3.2": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "stepfun/step-5": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "stepfun/step-5-preview": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "moonshot-ai/kimi-k2.7-code": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "qwen/qwen-3.8-max": {
+   "benches": {
+    "arena_text": {
+     "raw": 1486.9403545601244,
+     "rank": 20,
+     "n": 436,
+     "votes": 50856,
+     "norm": 96.1
+    },
+    "arena_writing": {
+     "raw": 1484.31478490903,
+     "rank": 18,
+     "n": 433,
+     "votes": 10675,
+     "norm": 95.1
+    },
+    "arena_chinese": {
+     "raw": 1543.6053360699373,
+     "rank": 16,
+     "n": 407,
+     "votes": 3687,
+     "norm": 96.0
+    },
+    "arena_coding": {
+     "raw": 1503.0782058501202,
+     "rank": 26,
+     "n": 430,
+     "votes": 12742,
+     "norm": 95.8
+    },
+    "arena_webdev": {
+     "raw": 1670.6930689433698,
+     "rank": 29,
+     "n": 177,
+     "votes": 3334,
+     "norm": 86.2
+    },
+    "arena_hard": {
+     "raw": 1501.1381670231078,
+     "rank": 19,
+     "n": 436,
+     "votes": 32979,
+     "norm": 95.7
+    },
+    "arena_vision": {
+     "raw": 1306.2435802833772,
+     "rank": 17,
+     "n": 180,
+     "votes": 12235,
+     "norm": 94.7
+    }
+   },
+   "dim": {
+    "text": 96.1,
+    "writing": 95.1,
+    "coding": 93.1,
+    "agentic": null,
+    "chinese": 96.0,
+    "vision": 94.7
+   },
+   "dim_orgs": {
+    "text": [
+     "lmarena"
+    ],
+    "writing": [
+     "lmarena"
+    ],
+    "coding": [
+     "lmarena"
+    ],
+    "vision": [
+     "lmarena"
+    ],
+    "agentic": [],
+    "chinese": [
+     "lmarena"
+    ]
+   },
+   "n_orgs_text": 1,
+   "qual": 96.1,
+   "qual_provisional": 96.1,
+   "disputed": {}
+  },
+  "qwen/qwen-3.8-27b": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "minimax/m3": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "z-ai/glm-5.2": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "bytedance/seed-2.1-pro": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "moonshot-ai/kimi-k3": {
+   "benches": {
+    "arena_text": {
+     "raw": 1475.0305929519832,
+     "rank": 31,
+     "n": 436,
+     "votes": 53579,
+     "norm": 95.3
+    },
+    "arena_writing": {
+     "raw": 1458.0317530254074,
+     "rank": 35,
+     "n": 433,
+     "votes": 11215,
+     "norm": 93.4
+    },
+    "arena_chinese": {
+     "raw": 1526.9151410022494,
+     "rank": 28,
+     "n": 407,
+     "votes": 3752,
+     "norm": 94.9
+    },
+    "arena_coding": {
+     "raw": 1505.0435318128373,
+     "rank": 23,
+     "n": 430,
+     "votes": 12548,
+     "norm": 95.9
+    },
+    "arena_webdev": {
+     "raw": 1659.4490599630126,
+     "rank": 31,
+     "n": 177,
+     "votes": 25287,
+     "norm": 85.6
+    },
+    "arena_hard": {
+     "raw": 1494.6361649529688,
+     "rank": 22,
+     "n": 436,
+     "votes": 33965,
+     "norm": 95.2
+    },
+    "arena_vision": {
+     "raw": 1297.992152384332,
+     "rank": 24,
+     "n": 180,
+     "votes": 25995,
+     "norm": 94.1
+    }
+   },
+   "dim": {
+    "text": 95.3,
+    "writing": 93.4,
+    "coding": 93.0,
+    "agentic": null,
+    "chinese": 94.9,
+    "vision": 94.1
+   },
+   "dim_orgs": {
+    "text": [
+     "lmarena"
+    ],
+    "writing": [
+     "lmarena"
+    ],
+    "coding": [
+     "lmarena"
+    ],
+    "vision": [
+     "lmarena"
+    ],
+    "agentic": [],
+    "chinese": [
+     "lmarena"
+    ]
+   },
+   "n_orgs_text": 1,
+   "qual": 95.3,
+   "qual_provisional": 95.3,
+   "disputed": {}
+  },
+  "qwen/qwen-3.6-plus": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "qwen/qwen-3.7-plus": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "bytedance/seed-2.1-turbo": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "tencent/hy4-preview": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "z-ai/glm-5": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "z-ai/glm-5.1": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "moonshot-ai/kimi-k2.6": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "qwen/qwen-3.7-max": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "baidu/ernie-5.1": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "longcat-2.0": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "stepfun/step-3.7-flash": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  },
+  "baidu/ernie-light-dt-1.0": {
+   "benches": {},
+   "dim": {
+    "text": null,
+    "writing": null,
+    "coding": null,
+    "agentic": null,
+    "chinese": null,
+    "vision": null
+   },
+   "dim_orgs": {
+    "text": [],
+    "writing": [],
+    "coding": [],
+    "vision": [],
+    "agentic": [],
+    "chinese": []
+   },
+   "n_orgs_text": 0,
+   "qual": null,
+   "qual_provisional": null,
+   "disputed": {}
+  }
+ },
+ "family": {
+  "deepseek/deepseek-v4.1-flash": {
+   "note": "平台 alias 不带版本号。MoAT 实际路由到 1214 还是 1017 未查证 → 本表不给它合并分，只列两个具名版的证据，路由前先按交接单待办 1 核对回包 model 字段。",
+   "1214": {
+    "lb": {
+     "raw": 70.2,
+     "norm": 81.9
+    },
+    "aa": {
+     "raw": 38.0,
+     "norm": 61.3
+    }
+   },
+   "1017": {
+    "lb": {
+     "raw": 67.6,
+     "norm": 78.9
+    }
+   }
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "note": "具名 1017：只有 LiveBench 一榜（AA/LMArena 均未收录 V4.1 版本，LMArena 只到 V4-Flash）。",
+   "1017": {
+    "lb": {
+     "raw": 67.6,
+     "norm": 78.9
+    }
+   }
+  }
+ }
+}

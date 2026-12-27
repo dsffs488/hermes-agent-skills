@@ -1,0 +1,225 @@
+{
+ "schema": 3,
+ "updated": "2026-12-07",
+ "unit": "元/百万 token（tokenplus 实付；七牛为采购价）",
+ "cost_def": {
+  "in_tokens": 20000,
+  "out_tokens": 8000,
+  "note": "单次任务成本口径"
+ },
+ "sources": {
+  "tokenplus": "portal actual_amount 2026-12-07（fetch_prices.py）",
+  "qiniu": "sufy overseas market 2026-12-04（未变）",
+  "scores": "AA Intelligence Index v5.0.2 + Vals（four_board_20261207.json）",
+  "dimensions": "LMArena text 2026-11-22（427 模型，分项 Elo）＋ references/dimension-evidence-20261207.md"
+ },
+ "warning": "tokenplus 价日波动：1017 12-04 0.32/1.28 → 12-07 0.64/2.56。用前必跑 fetch_prices.py。",
+ "models": {
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "platform": "tokenplus",
+   "in": 0.64,
+   "out": 2.56,
+   "cache": 0.0128,
+   "base_in": 2.0,
+   "base_out": 8.0,
+   "discount": "32%",
+   "tier": "L1 写作/代码/日常",
+   "aa": 32,
+   "vals": 59.66,
+   "unlisted": false
+  },
+  "qwen/qwen-3.7-flash": {
+   "platform": "tokenplus",
+   "in": 0.12,
+   "out": 0.48,
+   "cache": 0.012,
+   "base_in": 0.2,
+   "base_out": 0.8,
+   "discount": "60%",
+   "tier": "extract/translate 机械活",
+   "aa": null,
+   "vals": null,
+   "unlisted": false
+  },
+  "qwen/qwen4-max": {
+   "platform": "tokenplus",
+   "in": 4.7,
+   "out": 14.1,
+   "cache": 0.235,
+   "base_in": 10.0,
+   "base_out": 30.0,
+   "discount": "47%",
+   "tier": "L2 审稿/难判断/长文（按需）",
+   "aa": 43,
+   "vals": 61.66,
+   "unlisted": false
+  },
+  "minimax/m4": {
+   "platform": "tokenplus",
+   "in": 5.0,
+   "out": 20.0,
+   "cache": 0.3,
+   "base_in": 5.0,
+   "base_out": 20.0,
+   "discount": "无",
+   "tier": "L2 多模态/超长",
+   "aa": 47,
+   "vals": 61.65,
+   "unlisted": false
+  },
+  "anthropic/claude-haiku-5.5": {
+   "platform": "七牛(海外)",
+   "in": 0.69,
+   "out": 3.45,
+   "cache": 0.069,
+   "base_in": null,
+   "base_out": null,
+   "discount": null,
+   "tier": "en 英文改写",
+   "aa": 37,
+   "vals": null,
+   "unlisted": false
+  },
+  "openai/gpt-6.2-sol": {
+   "platform": "七牛(海外)",
+   "in": 13.8,
+   "out": 69.0,
+   "cache": 0.69,
+   "base_in": null,
+   "base_out": null,
+   "discount": null,
+   "tier": "L3 应急（七牛停用）",
+   "aa": 57,
+   "vals": null,
+   "unlisted": false
+  },
+  "anthropic/claude-opus-5.5": {
+   "platform": "七牛(海外)",
+   "in": 27.6,
+   "out": 138.0,
+   "cache": 1.38,
+   "base_in": null,
+   "base_out": null,
+   "discount": null,
+   "tier": "手动体验（不进档位）",
+   "aa": 59,
+   "vals": null,
+   "unlisted": true
+  },
+  "moonshot-ai/kimi-k3.1-pro": {
+   "platform": "tokenplus",
+   "in": 8.19,
+   "out": 42.84,
+   "cache": 0.819,
+   "base_in": 13.0,
+   "base_out": 68.0,
+   "discount": "63%",
+   "tier": "手动备用（同分但贵 2.45 倍）",
+   "aa": 47,
+   "vals": 60.88,
+   "unlisted": true
+  },
+  "qwen/qwen-3.8-max": {
+   "platform": "tokenplus",
+   "in": 6.3,
+   "out": 18.9,
+   "cache": 0.525,
+   "base_in": 12.0,
+   "base_out": 36.0,
+   "discount": "52.5%",
+   "tier": "候选·待 A/B（榜分打架）",
+   "aa": null,
+   "vals": null,
+   "unlisted": true
+  },
+  "teleai/xing4.1-preview:free": {
+   "platform": "tokenplus",
+   "in": 0.0,
+   "out": 0.0,
+   "cache": 0.0,
+   "base_in": null,
+   "base_out": null,
+   "discount": null,
+   "tier": "L0 免费（只做短活）",
+   "aa": null,
+   "vals": null,
+   "unlisted": false
+  },
+  "teleai/xing4.0-29b-a4b": {
+   "platform": "tokenplus",
+   "in": 0.0,
+   "out": 0.0,
+   "cache": 0.0,
+   "base_in": null,
+   "base_out": null,
+   "discount": null,
+   "tier": "零价机械档（无 free 标注，实收 0）",
+   "aa": null,
+   "vals": null,
+   "unlisted": true
+  },
+  "teleai/xing4.1-preview": {
+   "platform": "tokenplus",
+   "in": 0.0,
+   "out": 0.0,
+   "cache": 0.0,
+   "base_in": null,
+   "base_out": null,
+   "discount": null,
+   "tier": "零价草稿档（实收 0）",
+   "aa": null,
+   "vals": null,
+   "unlisted": true
+  }
+ },
+ "derived": {
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "cost_20k8k": 0.03328,
+   "x_vs_L1": 1.0
+  },
+  "qwen/qwen-3.7-flash": {
+   "cost_20k8k": 0.00624,
+   "x_vs_L1": 0.19
+  },
+  "qwen/qwen4-max": {
+   "cost_20k8k": 0.2068,
+   "x_vs_L1": 6.21
+  },
+  "minimax/m4": {
+   "cost_20k8k": 0.26,
+   "x_vs_L1": 7.81
+  },
+  "anthropic/claude-haiku-5.5": {
+   "cost_20k8k": 0.0414,
+   "x_vs_L1": 1.24
+  },
+  "openai/gpt-6.2-sol": {
+   "cost_20k8k": 0.828,
+   "x_vs_L1": 24.88
+  },
+  "anthropic/claude-opus-5.5": {
+   "cost_20k8k": 1.656,
+   "x_vs_L1": 49.76
+  },
+  "moonshot-ai/kimi-k3.1-pro": {
+   "cost_20k8k": 0.5065,
+   "x_vs_L1": 15.22
+  },
+  "qwen/qwen-3.8-max": {
+   "cost_20k8k": 0.2772,
+   "x_vs_L1": 8.33
+  },
+  "teleai/xing4.1-preview:free": {
+   "cost_20k8k": 0.0,
+   "x_vs_L1": 0.0
+  },
+  "teleai/xing4.0-29b-a4b": {
+   "cost_20k8k": 0.0,
+   "x_vs_L1": 0.0
+  },
+  "teleai/xing4.1-preview": {
+   "cost_20k8k": 0.0,
+   "x_vs_L1": 0.0
+  }
+ }
+}
