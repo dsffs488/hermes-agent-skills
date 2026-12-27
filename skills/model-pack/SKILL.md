@@ -32,6 +32,8 @@ py $SKILLS\model-pack\scripts\换档.py l1-主力 deepseek/deepseek-v4.1-flash-1
 
 `换档.py` 自动：①备份 `config.yaml` 到 `Hermes\data\_备份\`；②改主 config `providers.<slug>.model` 并把该 id 放回 `models` 池首位；③同步 `model.default`（若该段是默认段）；④同步 6 份 profile 同名段的 `model`/`models`；⑤自检（首选在池内、段名无空格、`model.default` 命中某段）；⑥打印改前→改后摘要。`--dry` 只打印不落盘。
 
+**`--dry` 的 diff 同时是漂移检测器**：diff 里出现「本以为已经一致」的 profile/字段，说明那几份早就漂了（手改过、或上次换档漏同步），不是噪音——当次一并修正，汇报里写「发现 X 份漂移已修」。所以 `--dry` 不能省，也不能只看目标文件对不对。
+
 ## 3. 查价
 
 - `prices.json` 是唯一价源（文件头带 `updated`，报价格必带日期），由 `py $SKILLS\model-pack\scripts\抓TP价目.py [--write]` 生成——**不手写价格，不把单价/倍率抄进文档**，一律写指针「价见 `prices.json`」。
