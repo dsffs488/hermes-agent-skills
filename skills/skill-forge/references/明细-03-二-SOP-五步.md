@@ -16,7 +16,7 @@ python $WORKSPACE\scripts\技能\skill_curator.py check
 |---|---|
 | 现有技能已完全覆盖 | **discard** —— 什么都不做，最多给 L2 补一条事实 |
 | 现有技能覆盖 80%，缺几个细节 | **improve** —— 直接改那个 `SKILL.md`，版本号 +1，账本记 `absorbed_into` |
-| 两个旧技能其实是一件事 | **merge** —— 合成伞技能，旧技能移 `_off`，见技能 `memory` 的整理章 |
+| 两个旧技能其实是一件事 | **merge** —— 合成伞技能，旧技能移 `_off`，见技能 `memory-system` 的整理章 |
 | 确实全新领域 | **create** —— 走第 3 步 |
 
 ### 第 3 步 · 建候选卡（不是直接建技能）

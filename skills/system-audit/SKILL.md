@@ -9,7 +9,7 @@ license: MIT
 metadata:
   hermes:
     tags: [evolution, 体检, 价格, 升级, 体系维护]
-    related_skills: [agent-toolchain, model-pack, memory, skill-forge]
+    related_skills: [toolchain-map, model-pack, memory, skill-forge]
 ---
 
 # 体系进化

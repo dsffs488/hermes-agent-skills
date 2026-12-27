@@ -1,310 +1,307 @@
 {
- "version": "v4.0.0",
- "updated": "2026-12-27",
- "note": "SKILL.md 档位表的机器可读镜像。改位子必须三处同步（SKILL.md 表 / catalog.md / 本文件），被替换的旧 ID 挪进 old_ids；改完跑 scripts/check_slot_sync.py，非零=有技能还咬着旧 ID。其他技能与脚本禁止硬编码具体 ID：技能写『模型包位子N（现行=…）』+指针，脚本调 scripts/resolve.py。 | 2026-12-27：主平台由 Command Code/MOAT 换回 TokenPlus，「L0 轻量/L1 主力/L1w 写作/L2 强判读/L3 定生死」五档；MoAT 仅保留 provider 段烧剩余算力；价格一律写指针『价见 prices.json』，**本文件不写单价**（铁律 2）。",
- "platforms": {
-  "qianwen": {
-   "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
-   "native_base_url": "https://dashscope.aliyuncs.com/api/v1",
-   "key_env": "QIANWEN_API_KEY",
-   "scope": "图像/视频/音频/3D/向量/重排/OCR/翻译（DashScope 原生）；⚠️compatible-mode 的 LLM 端点整条 403 AccessDenied（2026-11-02 实测 3/3），已从 picker 摘除"
-  },
-  "commandcode": {
-   "base_url": "https://api.commandcode.ai/inference/v1",
-   "key_env": "HERMES_PROVIDER_COMMANDCODE_API_KEY",
-   "note": "MoAT/Command Code：2026-12-14～12-26 曾为主平台，现仅作「剩余算力」烧完即弃，非主平台"
-  },
-  "tokenplus": {
-   "base_url": "https://api.tokenplus.cn/v1",
-   "key_env": "HERMES_PROVIDER_TOKENPLUS_API_KEY",
-   "note": "主平台，2026-12-27 起（老板：MoAT 跨国充值费率太高）；国内平台直连不走代理；人民币按 token 实付，portal 价目免鉴权可抓"
-  }
- },
- "slots": {
-  "1_multimodal_understanding": {
-   "name": "① 多模态主力·理解",
-   "default": {
-    "id": "deepseek/deepseek-v4.1-flash-1214",
-    "platform": "tokenplus",
-    "price": "价见 prices.json（updated 见文件头；改动走 抓TP价目.py --write）",
-    "note": "2026-12-27 随主平台换回 TokenPlus 改到这里；同日老板口径：主力由 -1017 换成 -1214（榜更高）。池内备选 deepseek/deepseek-v4.1-flash-1017；写作位在 L1w（z-ai/glm-5.3-flash）、强判读 L2（xiaomi/mimo-v2.6-pro）、定生死 L3（minimax/m4）。"
-   },
-   "cheap": {
-    "id": "deepseek/deepseek-v4.1-flash",
-    "platform": "tokenplus",
-    "price": "0.5/2（融合 0.875）",
-    "status": "deprecated_by_AA",
-    "note": "⚠️ AA 已标 deprecated、Intelligence Index v5 = N/A → 无权威分背书；仅老板特批的极限省钱场景可用，不作主力"
-   },
-   "quality": [
-    {
-     "id": "qwen/qwen4-max",
-     "platform": "tokenplus",
-     "note": "2026-11-25 三榜交叉后升质量档首选：AA 43 / Vals 61.66，融合 7.05、每元 6.1"
+  "version": "v4.0.0",
+  "updated": "2026-12-27",
+  "note": "SKILL.md 档位表的机器可读镜像。改位子必须三处同步（SKILL.md 表 / catalog.md / 本文件），被替换的旧 ID 挪进 old_ids；改完跑 scripts/check_slot_sync.py，非零=有技能还咬着旧 ID。其他技能与脚本禁止硬编码具体 ID：技能写『模型包位子N（现行=…）』+指针，脚本调 scripts/resolve.py。 | 2026-12-27：主平台由 Command Code/MOAT 换回 TokenPlus，「L0 轻量/L1 主力/L1w 写作/L2 强判读/L3 定生死」五档；MoAT 仅保留 provider 段烧剩余算力；价格一律写指针『价见 prices.json』，**本文件不写单价**（铁律 2）。",
+  "platforms": {
+    "qianwen": {
+      "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+      "native_base_url": "https://dashscope.aliyuncs.com/api/v1",
+      "key_env": "QIANWEN_API_KEY",
+      "scope": "图像/视频/音频/3D/向量/重排/OCR/翻译（DashScope 原生）；⚠️compatible-mode 的 LLM 端点整条 403 AccessDenied（2026-11-02 实测 3/3），已从 picker 摘除"
     },
-    {
-     "id": "moonshot-ai/kimi-k3.1-pro",
-     "platform": "tokenplus",
-     "note": "AA 47 / Vals 60.88 仍是平台最高分，融合 16.85、每元 2.8，仅「必须最强」时用"
-    }
-   ],
-   "old_ids": [
-    "deepseek/deepseek-v4.1-flash"
-   ],
-   "consumers": [
-    "media-gen/references/photoshop/SKILL.md"
-   ]
-  },
-  "2_text_default": {
-   "name": "② 文本默认",
-   "default": {
-    "id": "deepseek/deepseek-v4.1-flash-1214",
-    "platform": "tokenplus",
-    "price": "价见 prices.json（updated 见文件头；改动走 抓TP价目.py --write）",
-    "note": "2026-12-27 随主平台换回 TokenPlus 改到这里；同日先改主力 -1017→-1214（榜更高），再改 L3 定生死首为 moonshot-ai/kimi-k3.2-flash（备选 minimax/m4）。池内备选 deepseek/deepseek-v4.1-flash-1017；写作位在 L1w（z-ai/glm-5.3-flash）、强判读 L2（xiaomi/mimo-v2.6-pro）。"
-   },
-   "fallback": {
-    "id": "google/gemini-4-carbon",
-    "platform": "commandcode",
-    "note": "2026-12-27 更正：MoAT 剩余段去重（只留 TP 没有的 id），原来的 deepseek/deepseek-v4.1-flash 已从该段移除 → fallback 改指同段仍在列的 google/gemini-4-carbon（剩余算力、非主平台）。⚠️原 qianwen fallback 整条 403，异构备链仍缺。"
-   },
-   "zero_cost": {
-    "id": "teleai/xing4.0-29b-a4b",
-    "platform": "tokenplus",
-    "price": "0",
-    "note": "仅经理/子代理批量文本"
-   },
-   "quality": {
-    "id": "moonshot-ai/kimi-k3.1-pro",
-    "platform": "tokenplus",
-    "price": "价见 prices.json",
-    "note": "AA v5 II 46，能力档；每元 2.73（融合 16.85）"
-   },
-   "old_ids": [
-    "deepseek/deepseek-v4-flash",
-    "deepseek/deepseek-v4.1-flash"
-   ],
-   "consumers": [
-    "novel-factory/SKILL.md",
-    "obsidian-notes/references/user-knowledge-base/SKILL.md",
-    "$VAULT/工具/知识库审查/audit_kb.py"
-   ],
-   "manual": {
-    "deepseek/deepseek-v4.1-flash": "AA 废弃无分，仅极限省钱（价见 prices.json）"
-   }
-  },
-  "3_image_gen": {
-   "name": "③ 图像生成",
-   "default": {
-    "id": "qwen-image-3.0",
-    "platform": "qianwen",
-    "price": "0.18/张"
-   },
-   "quality": {
-    "id": "qwen-image-3.0-pro",
-    "platform": "qianwen",
-    "price": "2k 0.50/张"
-   },
-   "cheap": {
-    "id": "z-image-turbo",
-    "platform": "qianwen",
-    "price": "0.10/张"
-   },
-   "old_ids": [
-    "wan2.6-t2i"
-   ],
-   "consumers": [
-    "media-gen/references/ai-image-generation/SKILL.md",
-    {
-     "path": "$WORK_DIR/写作/_出海短篇库/_源文件/cover_batch.sh",
-     "allow": "锁版：脚本固定 wan2.6-t2i 已验请求格式（位子③默认已改 qwen-image-3.0，端点不同，切换需重写脚本，见 platform-and-recipes.md §5）"
+    "commandcode": {
+      "base_url": "https://api.commandcode.ai/inference/v1",
+      "key_env": "HERMES_PROVIDER_COMMANDCODE_API_KEY",
+      "note": "MoAT/Command Code：2026-12-14～12-26 曾为主平台，现仅作「剩余算力」烧完即弃，非主平台"
     },
-    {
-     "path": "$WORK_DIR/写作/_出海短篇库/_源文件/cover_retry.sh",
-     "allow": "锁版：同上"
+    "tokenplus": {
+      "base_url": "https://api.tokenplus.cn/v1",
+      "key_env": "HERMES_PROVIDER_TOKENPLUS_API_KEY",
+      "note": "主平台，2026-12-27 起（老板：MoAT 跨国充值费率太高）；国内平台直连不走代理；人民币按 token 实付，portal 价目免鉴权可抓"
     }
-   ]
   },
-  "14_ocr": {
-   "name": "⑭ OCR/文档解析",
-   "default": {
-    "id": "qwen3.5-ocr",
-    "platform": "qianwen",
-    "price": "0.5/2"
-   },
-   "cheap": {
-    "id": "qwen-vl-ocr",
-    "platform": "qianwen",
-    "price": "0.3/0.5（Batch 半价）"
-   },
-   "old_ids": [],
-   "consumers": [
-    "office-fix/SKILL.md"
-   ]
-  },
-  "16_code": {
-   "name": "⑯ 代码",
-   "default": {
-    "id": "deepseek/deepseek-v4.1-flash-1214",
-    "platform": "tokenplus",
-    "price": "价见 prices.json（updated 见文件头；改动走 抓TP价目.py --write）",
-    "note": "2026-12-27 随主平台换回 TokenPlus 改到这里；同日老板口径：主力由 -1017 换成 -1214（榜更高）。池内备选 deepseek/deepseek-v4.1-flash-1017；写作位在 L1w（z-ai/glm-5.3-flash）、强判读 L2（xiaomi/mimo-v2.6-pro）、定生死 L3（minimax/m4）。"
-   },
-   "quality": {
-    "id": "qwen/qwen4-max",
-    "platform": "tokenplus",
-    "price": "4.7/14.1（融合 7.05）",
-    "note": "2026-11-25 四榜复核：LMArena WebDev #9（1752.1，平台可售最高；票数 1794 置信度中等）+ AA 43 + Vals 61.66；综合代码/网页最强"
-   },
-   "quality_agent": {
-    "id": "moonshot-ai/kimi-k3.1-pro",
-    "platform": "tokenplus",
-    "price": "8.19/42.84（融合 16.85）",
-    "note": "LMArena WebDev #17 + Vals Terminal-Bench 63.6（长程 agent 强）；贵 2.4×，只在长程 agent 需要时用"
-   },
-   "quality_alt": {
-    "id": "qwen3-coder-plus",
-    "platform": "qianwen",
-    "price": "4/16（≤32K，阶梯至 20/200）"
-   },
-   "cheap": {
-    "id": "qwen3-coder-flash",
-    "platform": "qianwen",
-    "price": "1/4（≤32K）"
-   },
-   "old_ids": [
-    "moonshot-ai/kimi-k2.7-code",
-    "deepseek/deepseek-v4.1-flash"
-   ],
-   "consumers": []
-  },
-  "4_image_edit": {
-   "name": "④ 图像编辑/改图",
-   "default": {
-    "id": "wan2.7-image",
-    "platform": "qianwen",
-    "price": "0.20/张"
-   },
-   "old_ids": [],
-   "consumers": []
-  },
-  "5_video_gen": {
-   "name": "⑤ 视频生成",
-   "default": {
-    "id": "MiniMax/MiniMax-H3",
-    "platform": "qianwen",
-    "price": "768P 0.50/秒"
-   },
-   "old_ids": [],
-   "consumers": []
-  },
-  "6_lipsync": {
-   "name": "⑥ 数字人/对口型",
-   "default": {
-    "id": "videoretalk",
-    "platform": "qianwen",
-    "price": "0.08/秒"
-   },
-   "old_ids": [],
-   "consumers": []
-  },
-  "7_tts": {
-   "name": "⑦ 语音合成",
-   "default": {
-    "id": "qwen3-tts-flash",
-    "platform": "qianwen",
-    "price": "0.80/万字符"
-   },
-   "quality": {
-    "id": "MiniMax/speech-2.8-hd"
-   },
-   "old_ids": [],
-   "consumers": []
-  },
-  "8_asr": {
-   "name": "⑧ 语音识别",
-   "default": {
-    "id": "fun-asr-flash-2026-06-15",
-    "platform": "qianwen",
-    "price": "0.00022/秒"
-   },
-   "old_ids": [],
-   "consumers": []
-  },
-  "9_music": {
-   "name": "⑨ 音乐生成",
-   "default": {
-    "id": "local:ACE-Step",
-    "platform": "local",
-    "price": "0元",
-    "note": "fun-music 403邀测锁死"
-   },
-   "old_ids": [],
-   "consumers": []
-  },
-  "10_3d": {
-   "name": "⑩ 3D生成",
-   "default": {
-    "id": "Tripo/Tripo-H3.1",
-    "platform": "qianwen",
-    "price": "0.70/次"
-   },
-   "old_ids": [],
-   "consumers": []
-  },
-  "11_text_embedding": {
-   "name": "⑪ 文本向量",
-   "default": {
-    "id": "qwen3.7-text-embedding-flash",
-    "platform": "qianwen",
-    "price": "0.125/百万token"
-   },
-   "old_ids": [],
-   "consumers": [
-    "obsidian-notes/references/user-knowledge-base/SKILL.md"
-   ],
-   "status": "cold",
-   "cold_since": "2026-10-21",
-   "note": "冷位：老板判定后续无使用场景，已从 SKILL.md 主表移入 §1.1；treated as registered-but-idle，真出现语义检索/图库混检/精排需求时提回主表。ID 与价目仍有效，resolve.py 照常可取。"
-  },
-  "12_mm_embedding": {
-   "name": "⑫ 多模态向量",
-   "default": {
-    "id": "tongyi-embedding-vision-flash",
-    "platform": "qianwen",
-    "price": "0.15/百万token"
-   },
-   "old_ids": [],
-   "consumers": [],
-   "status": "cold",
-   "cold_since": "2026-10-21",
-   "note": "冷位：老板判定后续无使用场景，已从 SKILL.md 主表移入 §1.1；treated as registered-but-idle，真出现语义检索/图库混检/精排需求时提回主表。ID 与价目仍有效，resolve.py 照常可取。"
-  },
-  "13_rerank": {
-   "name": "⑬ 重排",
-   "default": {
-    "id": "qwen3-rerank",
-    "platform": "qianwen",
-    "price": "0.5/百万token"
-   },
-   "old_ids": [],
-   "consumers": [],
-   "status": "cold",
-   "cold_since": "2026-10-21",
-   "note": "冷位：老板判定后续无使用场景，已从 SKILL.md 主表移入 §1.1；treated as registered-but-idle，真出现语义检索/图库混检/精排需求时提回主表。ID 与价目仍有效，resolve.py 照常可取。"
-  },
-  "15_translate": {
-   "name": "⑮ 翻译",
-   "default": {
-    "id": "qwen-mt-flash",
-    "platform": "qianwen",
-    "price": "0.7/1.95"
-   },
-   "old_ids": [],
-   "consumers": [],
-   "status": "cold",
-   "cold_since": "2026-10-21",
-   "note": "冷位：2026-10-21 实测专用翻译模型 5 例 1胜4负1平（文学/口语输主力，仅中→英合同术语更标准），且价 1.0125 > 主力 0.875。日常翻译直接用位子②。"
+  "slots": {
+    "1_multimodal_understanding": {
+      "name": "① 多模态主力·理解",
+      "default": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "platform": "tokenplus",
+        "price": "价见 prices.json（updated 见文件头；改动走 抓TP价目.py --write）",
+        "note": "2026-12-27 随主平台换回 TokenPlus 改到这里；同日老板口径：主力由 -1017 换成 -1214（榜更高）。池内备选 deepseek/deepseek-v4.1-flash-1017；写作位在 L1w（z-ai/glm-5.3-flash）、强判读 L2（xiaomi/mimo-v2.6-pro）、定生死 L3（minimax/m4）。"
+      },
+      "cheap": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "platform": "tokenplus",
+        "price": "0.5/2（融合 0.875）",
+        "status": "deprecated_by_AA",
+        "note": "⚠️ AA 已标 deprecated、Intelligence Index v5 = N/A → 无权威分背书；仅老板特批的极限省钱场景可用，不作主力"
+      },
+      "quality": [
+        {
+          "id": "qwen/qwen4-max",
+          "platform": "tokenplus",
+          "note": "2026-11-25 三榜交叉后升质量档首选：AA 43 / Vals 61.66，融合 7.05、每元 6.1"
+        },
+        {
+          "id": "moonshot-ai/kimi-k3.1-pro",
+          "platform": "tokenplus",
+          "note": "AA 47 / Vals 60.88 仍是平台最高分，融合 16.85、每元 2.8，仅「必须最强」时用"
+        }
+      ],
+      "old_ids": [
+        "deepseek/deepseek-v4.1-flash"
+      ],
+      "consumers": [
+        "media-gen/references/photoshop/SKILL.md"
+      ]
+    },
+    "2_text_default": {
+      "name": "② 文本默认",
+      "default": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "platform": "tokenplus",
+        "price": "价见 prices.json（updated 见文件头；改动走 抓TP价目.py --write）",
+        "note": "2026-12-27 随主平台换回 TokenPlus 改到这里；同日先改主力 -1017→-1214（榜更高），再改 L3 定生死首为 moonshot-ai/kimi-k3.2-flash（备选 minimax/m4）。池内备选 deepseek/deepseek-v4.1-flash-1017；写作位在 L1w（z-ai/glm-5.3-flash）、强判读 L2（xiaomi/mimo-v2.6-pro）。"
+      },
+      "fallback": {
+        "id": "google/gemini-4-carbon",
+        "platform": "commandcode",
+        "note": "2026-12-27 更正：MoAT 剩余段去重（只留 TP 没有的 id），原来的 deepseek/deepseek-v4.1-flash 已从该段移除 → fallback 改指同段仍在列的 google/gemini-4-carbon（剩余算力、非主平台）。⚠️原 qianwen fallback 整条 403，异构备链仍缺。"
+      },
+      "zero_cost": {
+        "id": "teleai/xing4.0-29b-a4b",
+        "platform": "tokenplus",
+        "price": "0",
+        "note": "仅经理/子代理批量文本"
+      },
+      "quality": {
+        "id": "moonshot-ai/kimi-k3.1-pro",
+        "platform": "tokenplus",
+        "price": "价见 prices.json",
+        "note": "AA v5 II 46，能力档；每元 2.73（融合 16.85）"
+      },
+      "old_ids": [
+        "deepseek/deepseek-v4-flash",
+        "deepseek/deepseek-v4.1-flash"
+      ],
+      "consumers": [
+        "novel-factory/SKILL.md",
+        "$VAULT/工具/知识库审查/audit_kb.py"
+      ],
+      "manual": {
+        "deepseek/deepseek-v4.1-flash": "AA 废弃无分，仅极限省钱（价见 prices.json）"
+      }
+    },
+    "3_image_gen": {
+      "name": "③ 图像生成",
+      "default": {
+        "id": "qwen-image-3.0",
+        "platform": "qianwen",
+        "price": "0.18/张"
+      },
+      "quality": {
+        "id": "qwen-image-3.0-pro",
+        "platform": "qianwen",
+        "price": "2k 0.50/张"
+      },
+      "cheap": {
+        "id": "z-image-turbo",
+        "platform": "qianwen",
+        "price": "0.10/张"
+      },
+      "old_ids": [
+        "wan2.6-t2i"
+      ],
+      "consumers": [
+        "media-gen/references/ai-image-generation/SKILL.md",
+        {
+          "path": "$WORK_DIR/写作/_出海短篇库/_源文件/cover_batch.sh",
+          "allow": "锁版：脚本固定 wan2.6-t2i 已验请求格式（位子③默认已改 qwen-image-3.0，端点不同，切换需重写脚本，见 platform-and-recipes.md §5）"
+        },
+        {
+          "path": "$WORK_DIR/写作/_出海短篇库/_源文件/cover_retry.sh",
+          "allow": "锁版：同上"
+        }
+      ]
+    },
+    "14_ocr": {
+      "name": "⑭ OCR/文档解析",
+      "default": {
+        "id": "qwen3.5-ocr",
+        "platform": "qianwen",
+        "price": "0.5/2"
+      },
+      "cheap": {
+        "id": "qwen-vl-ocr",
+        "platform": "qianwen",
+        "price": "0.3/0.5（Batch 半价）"
+      },
+      "old_ids": [],
+      "consumers": [
+        "office-fix/SKILL.md"
+      ]
+    },
+    "16_code": {
+      "name": "⑯ 代码",
+      "default": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "platform": "tokenplus",
+        "price": "价见 prices.json（updated 见文件头；改动走 抓TP价目.py --write）",
+        "note": "2026-12-27 随主平台换回 TokenPlus 改到这里；同日老板口径：主力由 -1017 换成 -1214（榜更高）。池内备选 deepseek/deepseek-v4.1-flash-1017；写作位在 L1w（z-ai/glm-5.3-flash）、强判读 L2（xiaomi/mimo-v2.6-pro）、定生死 L3（minimax/m4）。"
+      },
+      "quality": {
+        "id": "qwen/qwen4-max",
+        "platform": "tokenplus",
+        "price": "4.7/14.1（融合 7.05）",
+        "note": "2026-11-25 四榜复核：LMArena WebDev #9（1752.1，平台可售最高；票数 1794 置信度中等）+ AA 43 + Vals 61.66；综合代码/网页最强"
+      },
+      "quality_agent": {
+        "id": "moonshot-ai/kimi-k3.1-pro",
+        "platform": "tokenplus",
+        "price": "8.19/42.84（融合 16.85）",
+        "note": "LMArena WebDev #17 + Vals Terminal-Bench 63.6（长程 agent 强）；贵 2.4×，只在长程 agent 需要时用"
+      },
+      "quality_alt": {
+        "id": "qwen3-coder-plus",
+        "platform": "qianwen",
+        "price": "4/16（≤32K，阶梯至 20/200）"
+      },
+      "cheap": {
+        "id": "qwen3-coder-flash",
+        "platform": "qianwen",
+        "price": "1/4（≤32K）"
+      },
+      "old_ids": [
+        "moonshot-ai/kimi-k2.7-code",
+        "deepseek/deepseek-v4.1-flash"
+      ],
+      "consumers": []
+    },
+    "4_image_edit": {
+      "name": "④ 图像编辑/改图",
+      "default": {
+        "id": "wan2.7-image",
+        "platform": "qianwen",
+        "price": "0.20/张"
+      },
+      "old_ids": [],
+      "consumers": []
+    },
+    "5_video_gen": {
+      "name": "⑤ 视频生成",
+      "default": {
+        "id": "MiniMax/MiniMax-H3",
+        "platform": "qianwen",
+        "price": "768P 0.50/秒"
+      },
+      "old_ids": [],
+      "consumers": []
+    },
+    "6_lipsync": {
+      "name": "⑥ 数字人/对口型",
+      "default": {
+        "id": "videoretalk",
+        "platform": "qianwen",
+        "price": "0.08/秒"
+      },
+      "old_ids": [],
+      "consumers": []
+    },
+    "7_tts": {
+      "name": "⑦ 语音合成",
+      "default": {
+        "id": "qwen3-tts-flash",
+        "platform": "qianwen",
+        "price": "0.80/万字符"
+      },
+      "quality": {
+        "id": "MiniMax/speech-2.8-hd"
+      },
+      "old_ids": [],
+      "consumers": []
+    },
+    "8_asr": {
+      "name": "⑧ 语音识别",
+      "default": {
+        "id": "fun-asr-flash-2026-06-15",
+        "platform": "qianwen",
+        "price": "0.00022/秒"
+      },
+      "old_ids": [],
+      "consumers": []
+    },
+    "9_music": {
+      "name": "⑨ 音乐生成",
+      "default": {
+        "id": "local:ACE-Step",
+        "platform": "local",
+        "price": "0元",
+        "note": "fun-music 403邀测锁死"
+      },
+      "old_ids": [],
+      "consumers": []
+    },
+    "10_3d": {
+      "name": "⑩ 3D生成",
+      "default": {
+        "id": "Tripo/Tripo-H3.1",
+        "platform": "qianwen",
+        "price": "0.70/次"
+      },
+      "old_ids": [],
+      "consumers": []
+    },
+    "11_text_embedding": {
+      "name": "⑪ 文本向量",
+      "default": {
+        "id": "qwen3.7-text-embedding-flash",
+        "platform": "qianwen",
+        "price": "0.125/百万token"
+      },
+      "old_ids": [],
+      "consumers": [],
+      "status": "cold",
+      "cold_since": "2026-10-21",
+      "note": "冷位：老板判定后续无使用场景，已从 SKILL.md 主表移入 §1.1；treated as registered-but-idle，真出现语义检索/图库混检/精排需求时提回主表。ID 与价目仍有效，resolve.py 照常可取。"
+    },
+    "12_mm_embedding": {
+      "name": "⑫ 多模态向量",
+      "default": {
+        "id": "tongyi-embedding-vision-flash",
+        "platform": "qianwen",
+        "price": "0.15/百万token"
+      },
+      "old_ids": [],
+      "consumers": [],
+      "status": "cold",
+      "cold_since": "2026-10-21",
+      "note": "冷位：老板判定后续无使用场景，已从 SKILL.md 主表移入 §1.1；treated as registered-but-idle，真出现语义检索/图库混检/精排需求时提回主表。ID 与价目仍有效，resolve.py 照常可取。"
+    },
+    "13_rerank": {
+      "name": "⑬ 重排",
+      "default": {
+        "id": "qwen3-rerank",
+        "platform": "qianwen",
+        "price": "0.5/百万token"
+      },
+      "old_ids": [],
+      "consumers": [],
+      "status": "cold",
+      "cold_since": "2026-10-21",
+      "note": "冷位：老板判定后续无使用场景，已从 SKILL.md 主表移入 §1.1；treated as registered-but-idle，真出现语义检索/图库混检/精排需求时提回主表。ID 与价目仍有效，resolve.py 照常可取。"
+    },
+    "15_translate": {
+      "name": "⑮ 翻译",
+      "default": {
+        "id": "qwen-mt-flash",
+        "platform": "qianwen",
+        "price": "0.7/1.95"
+      },
+      "old_ids": [],
+      "consumers": [],
+      "status": "cold",
+      "cold_since": "2026-10-21",
+      "note": "冷位：2026-10-21 实测专用翻译模型 5 例 1胜4负1平（文学/口语输主力，仅中→英合同术语更标准），且价 1.0125 > 主力 0.875。日常翻译直接用位子②。"
+    }
   }
- }
 }

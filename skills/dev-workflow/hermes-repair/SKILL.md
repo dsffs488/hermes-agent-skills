@@ -161,5 +161,5 @@ last_updated: 2026-12-19
 | **把桌面 UI 搬进浏览器**（hermes-workbench） | `references/desktop-workbench浏览器.md` |
 | **cron 定时任务整轮失败**：先查事件日志 1074 谁重启的（`StartMenuExperienceHost`=人点的）；`catch_up` 只补从未启动过的 slot；`unreachable_retry` 300/900/1800s 但分类器认不出裸 `RuntimeError("Connection error.")` | `references/cron定时任务-失败排障与补跑阶梯.md` |
 | **shell hooks 挂 开工体检／任务闸**（config `hooks.<event>`＋`hooks_auto_accept`；stdout 必须 `{"context":...}`；doctor 说 not allowlisted 不等于没生效；只有 pre_tool_call/pre_verify/pre_llm_call 能拦） | `references/shell-hooks-开工体检与任务闸.md` |
-| **子代理压到轻量档**（`delegation.*` 配置键）：全程 `hermes config set/unset`，**永不** patch config.yaml；档位名、模型 ID 与 `api_mode` 查 `model-pack` 现行表，本文件不复制具体值。**`fallback_providers` 不删会静默回退其他通道**。验法：派一条一行任务，后台完成报告的 `Model:` 行应为目标模型。注：轻量档走主平台（非 0 元免费档，价见 `model-pack/prices.json`）；旧 MOAT 时期命令勿照着重跑，0 元免费优先走 codebuddy（现役免费型号查 `model-pack`） | 本行即命令；配置生效后的域口径看 `dispatch` §通道表 |
+| **子代理压到轻量档**（`delegation.*` 配置键）：全程 `hermes config set/unset`，**永不** patch config.yaml；档位名、模型 ID 与 `api_mode` 查 `model-pack` 现行表，本文件不复制具体值。**`fallback_providers` 不删会静默回退其他通道**。验法：派一条一行任务，后台完成报告的 `Model:` 行应为目标模型。注：轻量档走主平台（非 0 元免费档，价见 `model-pack/prices.json`）；旧 MOAT 时期命令勿照着重跑，0 元免费优先走 codebuddy（现役免费型号查 `model-pack`） | 本行即命令；配置生效后的域口径看 `work-dispatch` §通道表 |
 

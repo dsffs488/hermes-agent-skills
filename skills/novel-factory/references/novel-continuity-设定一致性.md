@@ -15,7 +15,7 @@ books/<book_id>/
   meta.json            # 平台、语种、目标字数、每章字数区间、题材标签
   bible/
     characters.json    # 人物：姓名/别名/外貌/立场/关系/禁忌（不能写什么）
-    world.md           # 世界观硬规则、力量/社会体系、不可违反项
+    world.md           # 世界观硬规则、力量/<分区>、不可违反项
     timeline.md        # 时间线，标注章节锚点
     glossary.json      # 中外译名对照，出海书必填
     state.json         # 【关键】截至最新章的状态快照

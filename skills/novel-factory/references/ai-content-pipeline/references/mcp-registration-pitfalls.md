@@ -13,7 +13,7 @@
 import yaml
 from pathlib import Path
 
-cfg_path = Path('D:/Hermes/config.yaml')
+cfg_path = Path('$HERMES_DATA/config.yaml')
 cfg = yaml.safe_load(cfg_path.read_text(encoding='utf-8'))
 
 cfg['mcp_servers']['novel-workflow'] = {
@@ -34,7 +34,7 @@ cfg_path.write_text(
 
 ## config.yaml Write Protection
 
-Hermes blocks `patch`/`write` tools from modifying `D:\Hermes\config.yaml` (security guard). Always use `terminal` with a Python script to modify it.
+Hermes blocks `patch`/`write` tools from modifying `$HERMES_DATA\config.yaml` (security guard). Always use `terminal` with a Python script to modify it.
 
 ## API Key Truncation
 
@@ -54,5 +54,5 @@ This one works fine with `hermes mcp add` because it has no `--workdir`/`--env` 
 1. `hermes mcp test <name>` — confirm failure
 2. `cd <workdir> && echo '{"jsonrpc":"2.0","id":1,"method":"initialize",...}' | timeout 10 python server.py` — test direct stdio
 3. If direct works → config is wrong (check args/workdir/env in config.yaml)
-4. `grep -A 10 "<name>:" D:\Hermes\config.yaml` — inspect actual YAML
+4. `grep -A 10 "<name>:" $HERMES_DATA\config.yaml` — inspect actual YAML
 5. Fix via Python yaml rewrite (see above)

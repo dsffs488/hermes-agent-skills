@@ -154,7 +154,7 @@ cmd //c "C:\\Windows\\System32\\OneDriveSetup.exe /uninstall"              # One
 ```python
 import sqlite3
 s = sqlite3.connect('file:$HERMES_DATA/state.db?mode=ro', uri=True)
-d = sqlite3.connect(r'$AGENT_HOME\_备份\state.db')
+d = sqlite3.connect(r'$HERMES_DATA\state.db')
 s.backup(d)          # 源头只读打开，backup 是增量拷贝，不加写锁
 print(d.execute('pragma integrity_check').fetchone())   # 必须 ok
 ```

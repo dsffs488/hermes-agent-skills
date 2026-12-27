@@ -22,7 +22,7 @@ category: DSH开发
 
 | 子技能 | 触发 |
 |---|---|
-| **agent-toolchain** | 跑/改/清理自有脚本前先查它的台账（闸门/记忆/技能/环境四组 + 维护铁律 + 脚本生命周期） |
+| **toolchain-map** | 跑/改/清理自有脚本前先查它的台账（闸门/记忆/技能/环境四组 + 维护铁律 + 脚本生命周期） |
 | **hermes-repair** | Hermes 装坏了：版本不可用、双 Python、环境目录堆积、doctor 报错 |
 | plan | 先写 markdown 计划再动手；计划里不执行。→ 本技能 `references/plan/SKILL.md` |
 | systematic-debugging | 4-phase root cause debugging. → **用官方 `software-development/systematic-debugging`**（本技能已删副本） |
