@@ -41,6 +41,22 @@ MSI Center 是蛀虫：装它才控得住风扇/模式，它自己又常年故�
 > 所以**现在直接 `Enable-ScheduledTask` 恢复热键是安全的**，不会再堆积；但默认仍不启用（老板要手动开）。
 > 备份：原脚本 + 三个任务 XML 曾存于 `$WORKSPACE\_备份\GhostDeck-加锁-20261115\`，**该备份已于 2026-12 清理（目录实测不存在）**。
 
+### 技能目录改名/移动后：必须同步的 5 处外部引用（2026-12-27 实测踩到）
+
+面板脚本在技能目录里，但**启动链的 5 个节点全在技能目录之外**，技能目录一改名（如 `windows-ops` → `win-ops`），面板立刻「双击没反应」。改完必须逐个回读，缺一处就断链：
+
+| # | 位置 | 里面写死的路径 | 断了的表现 |
+|---|---|---|---|
+| 1 | 桌面 `风扇模式.lnk` | 曾直接指 `ghostdeck-panel.ps1` 的旧绝对路径 | 双击闪一下没窗口 |
+| 2 | 开始菜单 `风扇模式.lnk` | → `wscript.exe "…\GhostDeck\风扇模式.vbs"`（一般不受影响，但要确认它指的 vbs 还在） | 同上 |
+| 3 | `$WORK_DIR\工具\GhostDeck\风扇模式.vbs` | 内嵌 `ghostdeck-panel.ps1` 的绝对路径 | wscript 弹「找不到面板脚本」MsgBox |
+| 4 | `%LOCALAPPDATA%\GhostDeckFnF7\config.json` 的 `osd` 键 | `osd-show.ps1` 的绝对路径 | 面板能开但启动即报 `osd_labels.json` PathNotFound 并退出（**最隐蔽**，`-SelfTest` 才看得出来） |
+| 5 | 计划任务 `GhostDeck*`（`FnF7` / `Keepalive` / `RestoreMode`）的 `Arguments` | 三个脚本的绝对路径 | 开机恢复档位/热键静默失效 |
+
+- 统一做法：桌面 .lnk 也改指 `wscript.exe "…\风扇模式.vbs"`（和开始菜单一致，免控制台窗口），别直指 .ps1。
+- 改 `config.json` 前先 `cp config.json config.json.bak-<日期>`；写完跑 `powershell -File ghostdeck-panel.ps1 -SelfTest`，输出里 `labels :` 必须指向存在的新路径、`order/current` 正常，再 `wscript 风扇模式.vbs` 起真面板并用 `Get-Process powershell | ? MainWindowTitle -eq '风扇模式'` 验窗。
+- 通用体检脚本：`powershell -NoProfile -ExecutionPolicy Bypass -File $SKILLS\skill-forge\scripts\外部引用体检.ps1`（扫桌面/开始菜单/公共桌面所有 .lnk 与全部计划任务 Actions，凡含 `技能\` 或 `$AGENT_HOME\` 的绝对路径逐一 Test-Path，报断链清单）。技能改名收尾必跑。
+
 ## 1. 先选路：Windows 上只有两条
 
 | 路线 | 机制 | 代表工具 |
